@@ -15,16 +15,19 @@
     "claudemcpcontent.com": "Claude",
     "chatgpt.com": "OpenAI",
     "gemini.google.com": "AI",
-    "ibkr.com.cn": "金融·直连",
-    "bbae.com": "金融·直连",
-    "futunn.com": "金融·直连",
+    "ios.linux.do": "优先直连",
+    "cdn.ldstatic.com": "优先直连",
+    "linuxdo.org": "优先直连",
+    "ibkr.com.cn": "优先直连",
+    "bbae.com": "优先直连",
+    "futunn.com": "优先直连",
     "moomoo.com": "金融·代理",
     "futusg.com": "金融·代理",
     "api-gl.lbkrs.com": "金融·代理"
   },
   "outputs": {
     "config/Mihomo": {
-      "rules": 164565,
+      "rules": 164567,
       "groups": 19,
       "inventory_bound": false,
       "regex": 174,
@@ -116,6 +119,14 @@
           "sha256": "b9b63a353665292024418f2c20f2703ad6096030b3c014e190af4091dc6a67ac",
           "behavior": "classical",
           "rules": 665
+        },
+        {
+          "id": "service-linuxdo",
+          "path": "rule/Mihomo/services/linuxdo.yaml",
+          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/linuxdo.yaml",
+          "sha256": "028c5e38611ecae04cd05849e69c858b199b454ca4ea029d0e044e01e3524c23",
+          "behavior": "classical",
+          "rules": 2
         },
         {
           "id": "site-cn",
@@ -631,11 +642,11 @@
         }
       ],
       "config_path": "config/Mihomo/Proxy-Routing.yaml",
-      "config_sha256": "739292c3b703d840f8a28370533d20fb8b7a947533cbaf5f7399f8842860b2be"
+      "config_sha256": "d9c122ceea1d0f7da8c7f0b6c7de3a229c399e4dd0f10761e4304247d8874795"
     },
     "config/Shadowrocket": {
-      "rules": 165490,
-      "config_rules": 86,
+      "rules": 165493,
+      "config_rules": 88,
       "groups": 24,
       "remote_rule_sets": [
         {
@@ -723,8 +734,16 @@
           "path": "rule/Shadowrocket/variants/category-finance.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/category-finance.list",
           "sha256": "f11f14db00d8f35c9bad6acd3bb50bd246dc1f5796b17ea08b8fc6264795740b",
-          "policy": "金融·直连",
+          "policy": "优先直连",
           "rules": 665
+        },
+        {
+          "id": "service-linuxdo",
+          "path": "rule/Shadowrocket/services/linuxdo.list",
+          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/services/linuxdo.list",
+          "sha256": "6e025cc260163afeb10932813709b1b0eb00bf16ac020d30e9e430052931c1de",
+          "policy": "优先直连",
+          "rules": 2
         },
         {
           "id": "site-cn",
@@ -3222,7 +3241,7 @@
         }
       ],
       "config_path": "config/Shadowrocket/Proxy-Routing.conf",
-      "config_sha256": "ea18d23e84e339ac27f6d14c8accaccc08586fd41798e6ae6f0f4c4af86c64ac"
+      "config_sha256": "733fa301f155082d3267af3388f90d95a83c735d31a4c300d876c0b463200df9"
     }
   },
   "service_rules": {
@@ -3308,6 +3327,11 @@
           ],
           "removed": []
         }
+      },
+      "service-linuxdo": {
+        "upstream": "linuxdo",
+        "library_key": "services/linuxdo",
+        "rules": 2
       },
       "service-openai": {
         "upstream": "openai",
@@ -17215,7 +17239,8 @@
             "path": "rule/Shadowrocket/services/linuxdo.list",
             "sha256": "6e025cc260163afeb10932813709b1b0eb00bf16ac020d30e9e430052931c1de"
           },
-          "upstream": "linuxdo"
+          "upstream": "linuxdo",
+          "project": "service-linuxdo"
         },
         "lisiku": {
           "data_path": "data/services/lisiku",

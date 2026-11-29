@@ -138,7 +138,7 @@
       - "REJECT"
     "default-selected": "默认代理"
   -
-    "name": "金融·直连"
+    "name": "优先直连"
     "type": "select"
     "proxies":
       - "DIRECT"
@@ -366,6 +366,14 @@
     "format": "yaml"
     "path": "./rules/category-finance.yaml"
     "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/category-finance.yaml"
+    "interval": 86400
+    "proxy": "DIRECT"
+  "service-linuxdo":
+    "type": "http"
+    "behavior": "classical"
+    "format": "yaml"
+    "path": "./rules/service-linuxdo.yaml"
+    "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/linuxdo.yaml"
     "interval": 86400
     "proxy": "DIRECT"
   "site-cn":
@@ -922,6 +930,7 @@
   - "DOMAIN,oracle.sc.omtrdc.net,DIRECT"
   - "DOMAIN-SUFFIX,duolingo.com,DIRECT"
   - "DOMAIN-SUFFIX,duolingo.cn,DIRECT"
+  - "DOMAIN-SUFFIX,linuxdo.org,优先直连"
   - "DOMAIN-SUFFIX,browserleaks.com,默认代理"
   - "AND,((NETWORK,udp),(DOMAIN-SUFFIX,browserleaks.com)),REJECT"
   - "RULE-SET,site-private,DIRECT"
@@ -936,7 +945,8 @@
   - "RULE-SET,site-telegram,影音社交"
   - "RULE-SET,ip-telegram,影音社交,no-resolve"
   - "RULE-SET,site-apple,Apple"
-  - "RULE-SET,category-finance,金融·直连"
+  - "RULE-SET,category-finance,优先直连"
+  - "RULE-SET,service-linuxdo,优先直连"
   - "RULE-SET,site-cn,DIRECT"
   - "RULE-SET,site-oracle,DIRECT"
   - "RULE-SET,category-ai,AI"
