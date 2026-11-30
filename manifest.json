@@ -3247,9 +3247,9 @@
   "service_rules": {
     "v2fly": {
       "repository": "v2fly/domain-list-community",
-      "release": "20261129021924",
-      "commit": "a8727b99c31d7868243010ebdafb65fbfb6d19d6",
-      "sha256": "db09d13c28f51345aa5dd0878a3daf2bba883184771ca2eefca32ffbf105f6fe"
+      "release": "20261130013709",
+      "commit": "5f39b26c07d316fe9fcb7cda29a62b3f86c16273",
+      "sha256": "bf0bed3d2cb7b3adf1dd53d90a1a4771b4dc0dcbedd0d2256ca56487c5847061"
     },
     "routing_excluded_upstream_attributes": [
       "ads"
@@ -29277,17 +29277,17 @@
         },
         "category-flight-simulator": {
           "data_path": "data/groups/category-flight-simulator",
-          "data_sha256": "a0fae7d62f2b3baa782f6ea0778caba97a8c8efac70fe013ac7ef740e40674fc",
-          "data_entries": 79,
-          "rules": 79,
+          "data_sha256": "c25270a71df3e305f73778018e75790a4a97e0082c204927c88d8f592c86714a",
+          "data_entries": 81,
+          "rules": 81,
           "mihomo": {
             "path": "rule/Mihomo/groups/category-flight-simulator.yaml",
-            "sha256": "62a357289a488cfe05c8ae91092cd5c60b39f60ea698497a7c45b5c6590d61a5"
+            "sha256": "bf44d3eb89a04431cd7900478652e3de8cd212c577de410e463a2f95e56e5ee7"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/category-flight-simulator.list",
-            "sha256": "56d029bbe4cfee7d3399fe419039618c5cd355e669bbf27d723a7a8873523e7b"
+            "sha256": "dbc7c84cdaf36de9f1d1c7999aa0ae3c4803d9a8c3412961a7b56ccd8009d700"
           },
           "upstream": "category-flight-simulator"
         },
@@ -31028,7 +31028,7 @@
     },
     "index": {
       "path": "data/README.md",
-      "sha256": "fb8d93e0d53c86ad8ac99dfd8f83d920ce668197b65ff57166bc62fcd57355eb"
+      "sha256": "2ce3548d832221701828f6034da76b13cb441f1f2e3adce1b258b9979e002480"
     }
   }
 }

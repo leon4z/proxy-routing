@@ -1,6 +1,6 @@
 # 规则库索引
 
-固定上游版本 `20261129021924`。
+固定上游版本 `20261130013709`。
 
 服务归入 services，聚合组与通用匹配集合归入 groups。聚合文件的 include 路径以 data/ 为起点。来源与本地补充记录在 manifest.json。
 
@@ -1493,7 +1493,7 @@
 | [groups/category-entertainment-cn](groups/category-entertainment-cn) | 945 | [YAML](../rule/Mihomo/groups/category-entertainment-cn.yaml) | 域名正则待适配 |
 | [groups/category-entertainment-ru](groups/category-entertainment-ru) | 35 | [YAML](../rule/Mihomo/groups/category-entertainment-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-entertainment-ru.list) |
 | [groups/category-finance](groups/category-finance) | 668 | [YAML](../rule/Mihomo/groups/category-finance.yaml) | [LIST](../rule/Shadowrocket/groups/category-finance.list) |
-| [groups/category-flight-simulator](groups/category-flight-simulator) | 79 | [YAML](../rule/Mihomo/groups/category-flight-simulator.yaml) | [LIST](../rule/Shadowrocket/groups/category-flight-simulator.list) |
+| [groups/category-flight-simulator](groups/category-flight-simulator) | 81 | [YAML](../rule/Mihomo/groups/category-flight-simulator.yaml) | [LIST](../rule/Shadowrocket/groups/category-flight-simulator.list) |
 | [groups/category-food-cn](groups/category-food-cn) | 66 | [YAML](../rule/Mihomo/groups/category-food-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-food-cn.list) |
 | [groups/category-forums](groups/category-forums) | 114 | [YAML](../rule/Mihomo/groups/category-forums.yaml) | [LIST](../rule/Shadowrocket/groups/category-forums.list) |
 | [groups/category-forums-ir](groups/category-forums-ir) | 2 | [YAML](../rule/Mihomo/groups/category-forums-ir.yaml) | [LIST](../rule/Shadowrocket/groups/category-forums-ir.list) |
