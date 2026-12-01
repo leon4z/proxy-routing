@@ -1,6 +1,6 @@
 # 规则库索引
 
-固定上游版本 `20261130013709`。
+固定上游版本 `20261201001928`。
 
 服务归入 services，聚合组与通用匹配集合归入 groups。聚合文件的 include 路径以 data/ 为起点。来源与本地补充记录在 manifest.json。
 
@@ -61,8 +61,8 @@
 | [services/aixcoder](services/aixcoder) | 2 | [YAML](../rule/Mihomo/services/aixcoder.yaml) | [LIST](../rule/Shadowrocket/services/aixcoder.list) |
 | [services/akamai](services/akamai) | 81 | [YAML](../rule/Mihomo/services/akamai.yaml) | [LIST](../rule/Shadowrocket/services/akamai.list) |
 | [services/akiko](services/akiko) | 3 | [YAML](../rule/Mihomo/services/akiko.yaml) | [LIST](../rule/Shadowrocket/services/akiko.list) |
-| [services/alibaba](services/alibaba) | 468 | [YAML](../rule/Mihomo/services/alibaba.yaml) | [LIST](../rule/Shadowrocket/services/alibaba.list) |
-| [services/alibabacloud](services/alibabacloud) | 12 | [YAML](../rule/Mihomo/services/alibabacloud.yaml) | [LIST](../rule/Shadowrocket/services/alibabacloud.list) |
+| [services/alibaba](services/alibaba) | 469 | [YAML](../rule/Mihomo/services/alibaba.yaml) | [LIST](../rule/Shadowrocket/services/alibaba.list) |
+| [services/alibabacloud](services/alibabacloud) | 13 | [YAML](../rule/Mihomo/services/alibabacloud.yaml) | [LIST](../rule/Shadowrocket/services/alibabacloud.list) |
 | [services/aligames](services/aligames) | 5 | [YAML](../rule/Mihomo/services/aligames.yaml) | [LIST](../rule/Shadowrocket/services/aligames.list) |
 | [services/aliyun](services/aliyun) | 89 | [YAML](../rule/Mihomo/services/aliyun.yaml) | [LIST](../rule/Shadowrocket/services/aliyun.list) |
 | [services/aliyun-drive](services/aliyun-drive) | 6 | [YAML](../rule/Mihomo/services/aliyun-drive.yaml) | [LIST](../rule/Shadowrocket/services/aliyun-drive.list) |
@@ -91,7 +91,7 @@
 | [services/apkcombo](services/apkcombo) | 1 | [YAML](../rule/Mihomo/services/apkcombo.yaml) | [LIST](../rule/Shadowrocket/services/apkcombo.list) |
 | [services/apkmirror](services/apkmirror) | 2 | [YAML](../rule/Mihomo/services/apkmirror.yaml) | [LIST](../rule/Shadowrocket/services/apkmirror.list) |
 | [services/apkpure](services/apkpure) | 6 | [YAML](../rule/Mihomo/services/apkpure.yaml) | [LIST](../rule/Shadowrocket/services/apkpure.list) |
-| [services/apple](services/apple) | 1703 | [YAML](../rule/Mihomo/services/apple.yaml) | [LIST](../rule/Shadowrocket/services/apple.list) |
+| [services/apple](services/apple) | 1708 | [YAML](../rule/Mihomo/services/apple.yaml) | [LIST](../rule/Shadowrocket/services/apple.list) |
 | [services/apple-dev](services/apple-dev) | 47 | [YAML](../rule/Mihomo/services/apple-dev.yaml) | [LIST](../rule/Shadowrocket/services/apple-dev.list) |
 | [services/apple-intelligence](services/apple-intelligence) | 5 | [YAML](../rule/Mihomo/services/apple-intelligence.yaml) | [LIST](../rule/Shadowrocket/services/apple-intelligence.list) |
 | [services/apple-music](services/apple-music) | 18 | [YAML](../rule/Mihomo/services/apple-music.yaml) | [LIST](../rule/Shadowrocket/services/apple-music.list) |
@@ -494,7 +494,7 @@
 | [services/gimy](services/gimy) | 4 | [YAML](../rule/Mihomo/services/gimy.yaml) | [LIST](../rule/Shadowrocket/services/gimy.list) |
 | [services/gismeteo](services/gismeteo) | 7 | [YAML](../rule/Mihomo/services/gismeteo.yaml) | [LIST](../rule/Shadowrocket/services/gismeteo.list) |
 | [services/gitbook](services/gitbook) | 2 | [YAML](../rule/Mihomo/services/gitbook.yaml) | [LIST](../rule/Shadowrocket/services/gitbook.list) |
-| [services/gitee](services/gitee) | 2 | [YAML](../rule/Mihomo/services/gitee.yaml) | [LIST](../rule/Shadowrocket/services/gitee.list) |
+| [services/gitee](services/gitee) | 3 | [YAML](../rule/Mihomo/services/gitee.yaml) | [LIST](../rule/Shadowrocket/services/gitee.list) |
 | [services/github](services/github) | 66 | [YAML](../rule/Mihomo/services/github.yaml) | [LIST](../rule/Shadowrocket/services/github.list) |
 | [services/github-copilot](services/github-copilot) | 7 | [YAML](../rule/Mihomo/services/github-copilot.yaml) | [LIST](../rule/Shadowrocket/services/github-copilot.list) |
 | [services/github1s](services/github1s) | 2 | [YAML](../rule/Mihomo/services/github1s.yaml) | [LIST](../rule/Shadowrocket/services/github1s.list) |
@@ -598,7 +598,7 @@
 | [services/ibm](services/ibm) | 20 | [YAML](../rule/Mihomo/services/ibm.yaml) | [LIST](../rule/Shadowrocket/services/ibm.list) |
 | [services/icable](services/icable) | 6 | [YAML](../rule/Mihomo/services/icable.yaml) | [LIST](../rule/Shadowrocket/services/icable.list) |
 | [services/icbc](services/icbc) | 58 | [YAML](../rule/Mihomo/services/icbc.yaml) | [LIST](../rule/Shadowrocket/services/icbc.list) |
-| [services/icloud](services/icloud) | 55 | [YAML](../rule/Mihomo/services/icloud.yaml) | [LIST](../rule/Shadowrocket/services/icloud.list) |
+| [services/icloud](services/icloud) | 56 | [YAML](../rule/Mihomo/services/icloud.yaml) | [LIST](../rule/Shadowrocket/services/icloud.list) |
 | [services/icloudprivaterelay](services/icloudprivaterelay) | 3 | [YAML](../rule/Mihomo/services/icloudprivaterelay.yaml) | [LIST](../rule/Shadowrocket/services/icloudprivaterelay.list) |
 | [services/ideco-ru](services/ideco-ru) | 3 | [YAML](../rule/Mihomo/services/ideco-ru.yaml) | [LIST](../rule/Shadowrocket/services/ideco-ru.list) |
 | [services/identrust](services/identrust) | 3 | [YAML](../rule/Mihomo/services/identrust.yaml) | [LIST](../rule/Shadowrocket/services/identrust.list) |
@@ -931,7 +931,7 @@
 | [services/oreilly](services/oreilly) | 6 | [YAML](../rule/Mihomo/services/oreilly.yaml) | [LIST](../rule/Shadowrocket/services/oreilly.list) |
 | [services/organicmaps](services/organicmaps) | 2 | [YAML](../rule/Mihomo/services/organicmaps.yaml) | [LIST](../rule/Shadowrocket/services/organicmaps.list) |
 | [services/origin](services/origin) | 9 | [YAML](../rule/Mihomo/services/origin.yaml) | [LIST](../rule/Shadowrocket/services/origin.list) |
-| [services/oschina](services/oschina) | 3 | [YAML](../rule/Mihomo/services/oschina.yaml) | [LIST](../rule/Shadowrocket/services/oschina.list) |
+| [services/oschina](services/oschina) | 4 | [YAML](../rule/Mihomo/services/oschina.yaml) | [LIST](../rule/Shadowrocket/services/oschina.list) |
 | [services/oskelly](services/oskelly) | 2 | [YAML](../rule/Mihomo/services/oskelly.yaml) | [LIST](../rule/Shadowrocket/services/oskelly.list) |
 | [services/osu](services/osu) | 9 | [YAML](../rule/Mihomo/services/osu.yaml) | [LIST](../rule/Shadowrocket/services/osu.list) |
 | [services/otpbank](services/otpbank) | 12 | [YAML](../rule/Mihomo/services/otpbank.yaml) | [LIST](../rule/Shadowrocket/services/otpbank.list) |
@@ -1451,7 +1451,7 @@
 | [groups/category-ads-ir](groups/category-ads-ir) | 7 | [YAML](../rule/Mihomo/groups/category-ads-ir.yaml) | [LIST](../rule/Shadowrocket/groups/category-ads-ir.list) |
 | [groups/category-ai-!cn](groups/category-ai-!cn) | 220 | [YAML](../rule/Mihomo/groups/category-ai-!cn.yaml) | 域名正则待适配 |
 | [groups/category-ai-chat-!cn](groups/category-ai-chat-!cn) | 220 | [YAML](../rule/Mihomo/groups/category-ai-chat-!cn.yaml) | 域名正则待适配 |
-| [groups/category-ai-cn](groups/category-ai-cn) | 129 | [YAML](../rule/Mihomo/groups/category-ai-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-ai-cn.list) |
+| [groups/category-ai-cn](groups/category-ai-cn) | 133 | [YAML](../rule/Mihomo/groups/category-ai-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-ai-cn.list) |
 | [groups/category-ai-ru](groups/category-ai-ru) | 13 | [YAML](../rule/Mihomo/groups/category-ai-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-ai-ru.list) |
 | [groups/category-android-app-download](groups/category-android-app-download) | 11 | [YAML](../rule/Mihomo/groups/category-android-app-download.yaml) | [LIST](../rule/Shadowrocket/groups/category-android-app-download.list) |
 | [groups/category-anticensorship](groups/category-anticensorship) | 128 | [YAML](../rule/Mihomo/groups/category-anticensorship.yaml) | [LIST](../rule/Shadowrocket/groups/category-anticensorship.list) |
@@ -1471,13 +1471,13 @@
 | [groups/category-cdn-cn](groups/category-cdn-cn) | 99 | [YAML](../rule/Mihomo/groups/category-cdn-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-cdn-cn.list) |
 | [groups/category-collaborate-cn](groups/category-collaborate-cn) | 26 | [YAML](../rule/Mihomo/groups/category-collaborate-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-collaborate-cn.list) |
 | [groups/category-communication](groups/category-communication) | 160 | [YAML](../rule/Mihomo/groups/category-communication.yaml) | [LIST](../rule/Shadowrocket/groups/category-communication.list) |
-| [groups/category-companies](groups/category-companies) | 8689 | [YAML](../rule/Mihomo/groups/category-companies.yaml) | 域名正则待适配 |
+| [groups/category-companies](groups/category-companies) | 8695 | [YAML](../rule/Mihomo/groups/category-companies.yaml) | 域名正则待适配 |
 | [groups/category-consent-management](groups/category-consent-management) | 14 | [YAML](../rule/Mihomo/groups/category-consent-management.yaml) | [LIST](../rule/Shadowrocket/groups/category-consent-management.list) |
 | [groups/category-container](groups/category-container) | 10 | [YAML](../rule/Mihomo/groups/category-container.yaml) | 域名正则待适配 |
 | [groups/category-cryptocurrency](groups/category-cryptocurrency) | 241 | [YAML](../rule/Mihomo/groups/category-cryptocurrency.yaml) | [LIST](../rule/Shadowrocket/groups/category-cryptocurrency.list) |
 | [groups/category-ddns](groups/category-ddns) | 111 | [YAML](../rule/Mihomo/groups/category-ddns.yaml) | [LIST](../rule/Shadowrocket/groups/category-ddns.list) |
 | [groups/category-dev](groups/category-dev) | 705 | [YAML](../rule/Mihomo/groups/category-dev.yaml) | 域名正则待适配 |
-| [groups/category-dev-cn](groups/category-dev-cn) | 147 | [YAML](../rule/Mihomo/groups/category-dev-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-dev-cn.list) |
+| [groups/category-dev-cn](groups/category-dev-cn) | 148 | [YAML](../rule/Mihomo/groups/category-dev-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-dev-cn.list) |
 | [groups/category-documents-cn](groups/category-documents-cn) | 23 | [YAML](../rule/Mihomo/groups/category-documents-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-documents-cn.list) |
 | [groups/category-doh](groups/category-doh) | 127 | [YAML](../rule/Mihomo/groups/category-doh.yaml) | [LIST](../rule/Shadowrocket/groups/category-doh.list) |
 | [groups/category-ecommerce](groups/category-ecommerce) | 1331 | [YAML](../rule/Mihomo/groups/category-ecommerce.yaml) | [LIST](../rule/Shadowrocket/groups/category-ecommerce.list) |
@@ -1565,11 +1565,11 @@
 | [groups/category-vpnservices](groups/category-vpnservices) | 69 | [YAML](../rule/Mihomo/groups/category-vpnservices.yaml) | [LIST](../rule/Shadowrocket/groups/category-vpnservices.list) |
 | [groups/category-web-archive](groups/category-web-archive) | 18 | [YAML](../rule/Mihomo/groups/category-web-archive.yaml) | [LIST](../rule/Shadowrocket/groups/category-web-archive.list) |
 | [groups/category-wiki-cn](groups/category-wiki-cn) | 15 | [YAML](../rule/Mihomo/groups/category-wiki-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-wiki-cn.list) |
-| [groups/cn](groups/cn) | 8571 | [YAML](../rule/Mihomo/groups/cn.yaml) | 域名正则待适配 |
+| [groups/cn](groups/cn) | 8574 | [YAML](../rule/Mihomo/groups/cn.yaml) | 域名正则待适配 |
 | [groups/connectivity-check](groups/connectivity-check) | 28 | [YAML](../rule/Mihomo/groups/connectivity-check.yaml) | [LIST](../rule/Shadowrocket/groups/connectivity-check.list) |
 | [groups/finance-proxy](groups/finance-proxy) | 34 | [YAML](../rule/Mihomo/groups/finance-proxy.yaml) | [LIST](../rule/Shadowrocket/groups/finance-proxy.list) |
-| [groups/geolocation-!cn](groups/geolocation-!cn) | 26076 | [YAML](../rule/Mihomo/groups/geolocation-!cn.yaml) | 域名正则待适配 |
-| [groups/geolocation-cn](groups/geolocation-cn) | 8540 | [YAML](../rule/Mihomo/groups/geolocation-cn.yaml) | 域名正则待适配 |
+| [groups/geolocation-!cn](groups/geolocation-!cn) | 26082 | [YAML](../rule/Mihomo/groups/geolocation-!cn.yaml) | 域名正则待适配 |
+| [groups/geolocation-cn](groups/geolocation-cn) | 8543 | [YAML](../rule/Mihomo/groups/geolocation-cn.yaml) | 域名正则待适配 |
 | [groups/google-registry-tld](groups/google-registry-tld) | 20 | [YAML](../rule/Mihomo/groups/google-registry-tld.yaml) | [LIST](../rule/Shadowrocket/groups/google-registry-tld.list) |
 | [groups/goproxy](groups/goproxy) | 2 | [YAML](../rule/Mihomo/groups/goproxy.yaml) | [LIST](../rule/Shadowrocket/groups/goproxy.list) |
 | [groups/misskey-universe](groups/misskey-universe) | 32 | [YAML](../rule/Mihomo/groups/misskey-universe.yaml) | [LIST](../rule/Shadowrocket/groups/misskey-universe.list) |

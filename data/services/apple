@@ -676,10 +676,14 @@ xn--hxtr4rozx.xn--czr694b
 xn--kput3imi374g.xn--hxt814e
 xn--ohq11k7pl25iyo8a.cn @cn
 xn--ruq8a011kt6y.xn--hxt814e
-full:apple.com.akadns.net
-full:configuration-lb.ls-apple.com.akadns.net
-full:push-apple.com.akadns.net
+apple-support.akadns.net
+apple.com.akadns.net
+apple.com.edgekey.net
+cdn-apple.com.akadns.net
 courier-push-apple.com.akadns.net
+ls-apple.com.akadns.net
+origin-apple.com.akadns.net
+push-apple.com.akadns.net
 captive.apple.com @cn
 full:amp-api-edge.apps.apple.com @cn
 full:amp-api-search-edge.apps.apple.com @cn
@@ -1596,7 +1600,8 @@ me.com
 myicloud.net
 mylcloud.net
 wwwicloud.com
-full:www-cdn.icloud.com.akadns.net
+icloud.com.akadns.net
+icloud.com.edgekey.net
 mask-api.icloud.com
 mask-h2.icloud.com
 mask.icloud.com
