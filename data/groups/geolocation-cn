@@ -136,6 +136,7 @@ include:services/netease @-!cn
 include:services/oppo @-!cn
 include:services/qianxin
 include:services/qihoo360
+include:services/skyworth
 include:services/sumkoo
 include:services/tcl
 include:services/tencent @-!cn
@@ -171,8 +172,11 @@ cpiccdn.com
 iachina.cn
 baicaf.com
 cc-pay.cn
+chanpay.com
 51106.cn
 chengquan.cn
+cloudpnr.com
+huifu.com
 cpicfunds.com
 daikuan.com
 dinpay.com
@@ -187,6 +191,7 @@ keruyun.com
 lehuipay.com
 lianlian.com
 lianlianpay.com
+mucfc.com
 pospal.cn
 qudian.com
 rong360.com
@@ -194,6 +199,8 @@ shengpay.com
 shfft.com
 shouqianba.com
 wosaimg.com
+umfintech.com
+umpay.com
 yeepay.com
 ysepay.com
 100ycdn.com
@@ -257,6 +264,11 @@ bthhotels.com
 homeinns.com
 cncn.com
 cncnimg.cn
+deli-tools.com
+delicloud.com
+jslink.com
+nbdeli.cn
+nbdeli.com
 didachuxing.com
 didapinche.com
 dmall.com
@@ -304,7 +316,6 @@ lumiai.com
 manmanbuy.com
 maxonesoft.com
 meiwulist.com
-nbdeli.com
 ozonbigsell.com
 pupuapi.com
 pupumall.com
@@ -345,6 +356,7 @@ kdslife.com
 klpbbs.com
 mala.cn
 mcbbs.net
+mydigit.cn
 netbig.top
 pcbeta.com
 right.com.cn
@@ -373,6 +385,7 @@ upe.net
 winos.me
 120ask.com
 120askimages.com
+315jiage.cn
 39.net
 ahfda.com
 biomart.cn
@@ -387,6 +400,7 @@ chunyu.mobi
 chunyuyisheng.com
 countsheep.cn
 xinli001.com
+dayi.org.cn
 eword.cn
 haodf.com
 hdfimg.com
@@ -439,6 +453,7 @@ pbccrc.org.cn
 piyao.org.cn
 redcross.org.cn
 sqqmtj.com
+wenming.cn
 zgbznet.com.cn
 zgjx.cn
 airchangan.com
@@ -448,6 +463,7 @@ ch.com
 china-sss.com
 springairlines.com
 chinaexpressair.com
+csair.cn
 csair.com
 flycua.com
 gxairlines.com
@@ -506,6 +522,7 @@ zyh365.com
 53kf.com
 7moor-fs1.com
 7moor.com
+95ykf.com
 aaej.cn
 air-matters.com
 full:api.blipsandchitz.me
@@ -577,7 +594,11 @@ isigning.cn
 isigning.com
 jianzhimao.com
 jobui.com
+kf5.com
 luyong.com
+meiqia.com
+meiqiacloud.com
+meiqiausercontent.com
 meishichina.com
 meishitx.com
 miaotixing.com
@@ -585,6 +606,7 @@ moseeker.com
 ntalker.com
 paidui.com
 sangfor.com.cn
+sekorm.com
 sencdn.com
 seniverse.com
 shixiseng.com
@@ -599,10 +621,14 @@ tianqistatic.com
 tuhu.cn
 tuhu.org
 viayoo.com
+weiling.cn
 weimob.com
 weimobdc.com
 wenjuan.com
 xbext.com
+xeknow.com
+xiaoe-tech.com
+xiaoeknow.com
 yinxiang.com
 yonyou.com
 yonyoucloud.com
@@ -636,7 +662,6 @@ xhsdzd.com
 xinhuashudian.com
 51togic.com
 avlyun.com
-bangcle.com
 dreame.tech
 fastcom.com.cn
 ibaotu.com
@@ -663,6 +688,8 @@ anquan.org
 hackernews.cc
 knownsec.com
 yunaq.com
+bangcle.com
+everisker.com
 caocao.com.cn
 caocaokeji.cn
 cfp.cn
@@ -674,6 +701,9 @@ maxhub.com
 seewo.com
 daotudashi.com
 xunjiepdf.com
+eebbk.com
+eebbk.net
+okii.com
 fnnas.com
 fnnas.net
 fnos.net
@@ -704,11 +734,12 @@ onedns.net
 shellpub.com
 threatbook.cn
 threatbook.com
+pantum.cn
 58pic.com
 qiantucdn.com
+robam.com
+shoprobam.com
 saicmobility.com
-skyworth.com
-skyworthdigital.com
 t3go.cn
 xiaolachuxing.com
 xlcx.cn
@@ -768,7 +799,6 @@ ycrx360.com
 114piaowu.com
 114shouji.com
 119you.com
-123u.com
 1637.com
 16888.com
 16rd.com
@@ -1136,7 +1166,6 @@ gaishitongshu.com
 game234.com
 gamepp.com
 gaojiua.com
-gaoshouyou.com
 gaoxiaojob.com
 gdjdxy.com
 gdliontech.com
@@ -1290,9 +1319,6 @@ jsyks.com
 juefeng.com
 julebu.co
 julive.com
-juwan.com
-juxia.com
-jyimg.com
 k366.com
 kaifubiao.com
 kaijiacloud.com
@@ -1305,7 +1331,6 @@ kaopu001.com
 kcttpa.com
 kejet.net
 keyoo.com
-kf5.com
 kimiss.com
 kingdee.com
 kiwiot.com
@@ -1389,7 +1414,6 @@ meijian.com
 meika360.com
 meilishuo.com
 meimingteng.com
-meiqia.com
 metax-tech.com
 meloong.com
 mengtuoshi.wang
@@ -1421,7 +1445,6 @@ mumayi.com
 muomou.com
 muzhiwan.com
 mydown.com
-mykuaidi.com
 myshopex.com
 myshow360.net
 myyx618.com
@@ -1707,7 +1730,6 @@ xfdown.com
 xiankabao.com
 xiaobaixitong.com
 xiaochuanyun.com
-xiaoe-tech.com
 xiaogouh5.com
 xiaoka.tv
 xiaokaxiu.com
