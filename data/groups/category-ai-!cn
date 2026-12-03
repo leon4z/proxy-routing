@@ -12,6 +12,7 @@ include:services/huggingface
 include:services/jetbrains-ai
 include:services/liveperson
 include:services/manus
+include:services/meta-ai
 include:services/openai
 include:services/perplexity
 include:services/poe
@@ -34,10 +35,6 @@ jasper.ai
 typesafe.ai
 kimi.ai
 moonshot.ai
-meta.ai
-metaaivm.com
-metaaiusercontent.com
-muse.ai
 agentclientprotocol.com
 anythingllm.com
 arena.ai
