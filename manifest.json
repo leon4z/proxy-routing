@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "audience": "public",
-  "source_commit": "5cd0bff8713cd111d97cda586078da09d150924f",
-  "sources_sha256": "444b04f149fded4a03e47533e4028da4fb9c107aa5dc603e6688c3f4d680b543",
+  "source_commit": "153578760b18c9f01ad2e60ec98c59534c88c98e",
+  "sources_sha256": "7e0e4da58660085c040bc0032e5dd66716e4cd620f35653a7eb489d9a01f9687",
   "coverage": {
     "claude.com": "Claude",
     "api.claude.com": "Claude",
@@ -27,7 +27,7 @@
   },
   "outputs": {
     "config/Mihomo": {
-      "rules": 164591,
+      "rules": 160137,
       "groups": 19,
       "inventory_bound": false,
       "regex": 174,
@@ -36,7 +36,7 @@
           "id": "site-category-ads-all",
           "path": "rule/Mihomo/variants/site-category-ads-all.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-category-ads-all.yaml",
-          "sha256": "9911d328f6ae0c979da9f3fee5adfa1a8df02e6c08e4cf2b8692de4c057839ae",
+          "sha256": "a854286d17abfccaab84809539f3a5cb9bd1f94722abe48d238435306b81ec42",
           "behavior": "classical",
           "rules": 910
         },
@@ -108,7 +108,7 @@
           "id": "site-apple",
           "path": "rule/Mihomo/variants/site-apple.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-apple.yaml",
-          "sha256": "cf8539648f47b0bf1b0e397809f574811dc9db27a97205b5b58b37f7d5280de5",
+          "sha256": "e8c99ab8f079fb6eb31c60c6e1f03f224c93104d789422e2bf0152ad471bfcf6",
           "behavior": "classical",
           "rules": 1673
         },
@@ -116,9 +116,9 @@
           "id": "category-finance",
           "path": "rule/Mihomo/variants/category-finance.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/category-finance.yaml",
-          "sha256": "b9b63a353665292024418f2c20f2703ad6096030b3c014e190af4091dc6a67ac",
+          "sha256": "f70ca76509fe7551df51af9ed9fe2123589cd23f7ce15c03b6053302ff7927ab",
           "behavior": "classical",
-          "rules": 665
+          "rules": 666
         },
         {
           "id": "service-linuxdo",
@@ -156,7 +156,7 @@
           "id": "site-category-ai-!cn",
           "path": "rule/Mihomo/variants/site-category-ai-!cn.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-category-ai-!cn.yaml",
-          "sha256": "5817c573d78e455cf90230d1335d94102550f34f70f4aa5bedfdd6764ac889fb",
+          "sha256": "1a605867b142f30fadff624d5839ddc1d8f7143d0b9432802cee10c33df6e938",
           "behavior": "classical",
           "rules": 224
         },
@@ -260,7 +260,7 @@
           "id": "site-amazon",
           "path": "rule/Mihomo/variants/site-amazon.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-amazon.yaml",
-          "sha256": "74b038bc5e5e3080f7f4dff1cb50b650691616e9d32ab70144c4a4191fd62d48",
+          "sha256": "4c9dce6efcb835876c75cb4f08702d37f540312cf22fe1ef4973e236d39c8e9c",
           "behavior": "classical",
           "rules": 250
         },
@@ -308,7 +308,7 @@
           "id": "site-category-games",
           "path": "rule/Mihomo/variants/site-category-games.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-category-games.yaml",
-          "sha256": "2747f5913faf75cf07f2dd0378de56baa76bb8a614643cc2a8e9c53cd765e25a",
+          "sha256": "768a873ccedb7493a72a12fa9df8634f8034c3e7351b9bf0350b99dd863127e8",
           "behavior": "classical",
           "rules": 1085
         },
@@ -324,7 +324,7 @@
           "id": "site-microsoft",
           "path": "rule/Mihomo/variants/site-microsoft.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-microsoft.yaml",
-          "sha256": "b3e2c662112b2d915d6a65b25effef333aec07edc6f90a76913f2060080a0c66",
+          "sha256": "152aa50a917bb5516dcb54b3bd7ef5684ff53438c34cd25d0e1bd88f36724141",
           "behavior": "classical",
           "rules": 763
         },
@@ -332,7 +332,7 @@
           "id": "site-google",
           "path": "rule/Mihomo/variants/site-google.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-google.yaml",
-          "sha256": "2813658943a4b1de240a682db2a75c33dcd4bdf94e28a47d828f5e8d478df4c9",
+          "sha256": "1d4e375dfd23c13011df4082c8610337dcd36f96d07c7d3f4f5a8e8abd8aea8e",
           "behavior": "classical",
           "rules": 1081
         },
@@ -340,7 +340,7 @@
           "id": "site-bilibili",
           "path": "rule/Mihomo/variants/site-bilibili.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-bilibili.yaml",
-          "sha256": "c942f04c1fa613b96ca39ae886af859d24b057258b4348f21af6e6adde609248",
+          "sha256": "e048910ce27581af3c9044ed685c4b714b6452b6253fb2626863bbc11fc1c592",
           "behavior": "classical",
           "rules": 53
         },
@@ -372,7 +372,7 @@
           "id": "site-tencent",
           "path": "rule/Mihomo/variants/site-tencent.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-tencent.yaml",
-          "sha256": "54714d44aa1e21d4ae0ed9da18525a87d3005f2dbeb080056ce20407c584c489",
+          "sha256": "1223d40a10147e930837ef680c196b6acb0f043fee10d90f80ae7d2a636bb266",
           "behavior": "classical",
           "rules": 689
         },
@@ -420,9 +420,9 @@
           "id": "ip-facebook",
           "path": "rule/Mihomo/variants/ip-facebook.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/ip-facebook.yaml",
-          "sha256": "3213a38afa7cef05bf7f5e23894675322610c798d8167253a3be055e8393bfb4",
+          "sha256": "2fbfc7f408d927c55fdeb58918e7954b062eb38663c48e04cfdde413522c80ad",
           "behavior": "classical",
-          "rules": 122
+          "rules": 124
         },
         {
           "id": "ip-twitter",
@@ -436,17 +436,17 @@
           "id": "ip-google",
           "path": "rule/Mihomo/variants/ip-google.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/ip-google.yaml",
-          "sha256": "c9427cf05f6af7f10de8b20b95dcaacf52addef127f9b4a182549cd941c2bcca",
+          "sha256": "de38fd27356707f9583093005e4bca7f76cc13a435513ee93786648b5942c390",
           "behavior": "classical",
-          "rules": 6915
+          "rules": 6788
         },
         {
           "id": "ip-cn",
           "path": "rule/Mihomo/variants/ip-cn.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/ip-cn.yaml",
-          "sha256": "17c593c772a4b7acfe3c19fbb9206ef0723a1de258ee356b748b933b1f42d505",
+          "sha256": "822bd3e5f9106c930763b7dcb71c5ead954da1cccd020a9e35b783db9da8a58a",
           "behavior": "classical",
-          "rules": 9735
+          "rules": 5402
         },
         {
           "id": "service-gemini",
@@ -620,9 +620,9 @@
           "id": "site-geolocation-!cn",
           "path": "rule/Mihomo/variants/site-geolocation-!cn.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-geolocation-!cn.yaml",
-          "sha256": "83897f1021eb31325a083101ebdbd5ffd95bf1a5b5096f97d882fe062e715841",
+          "sha256": "3cab4f2153809bcb8dd2a83a7ce33f37b545558c950acf9135f4e37a9c320be4",
           "behavior": "classical",
-          "rules": 27398
+          "rules": 27401
         },
         {
           "id": "dns-site-cn",
@@ -645,7 +645,7 @@
       "config_sha256": "f384780f0290eb2a47198d54a4dbb04dde1ff8dccc7163032811194cc0293c4d"
     },
     "config/Shadowrocket": {
-      "rules": 165517,
+      "rules": 161063,
       "config_rules": 88,
       "groups": 24,
       "remote_rule_sets": [
@@ -653,7 +653,7 @@
           "id": "site-category-ads-all",
           "path": "rule/Shadowrocket/variants/site-category-ads-all.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-category-ads-all.list",
-          "sha256": "96bef17170cd05dba77834caf2eac69e43da270ff7266a10aaa5675e3d01a3e6",
+          "sha256": "3b14d6104548d458fa366ad02d75e3edc63dd0b3a8c528f4fd57ae54c2a8a693",
           "policy": "REJECT",
           "rules": 911
         },
@@ -725,7 +725,7 @@
           "id": "site-apple",
           "path": "rule/Shadowrocket/variants/site-apple.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-apple.list",
-          "sha256": "a52e5548e80536ed8a1e2d9ab2bd1b8c9f172930749885f33ec6518c0d1e09ca",
+          "sha256": "8973cbdff711d56dcf06e3bfe0ad5a3b719778f842a58e37f747baef5449ea45",
           "policy": "Apple",
           "rules": 1673
         },
@@ -733,9 +733,9 @@
           "id": "category-finance",
           "path": "rule/Shadowrocket/variants/category-finance.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/category-finance.list",
-          "sha256": "f11f14db00d8f35c9bad6acd3bb50bd246dc1f5796b17ea08b8fc6264795740b",
+          "sha256": "53534f346f46e40cc870833d9bd8bdc4833cbc0a114716568f68047177fdf3f0",
           "policy": "优先直连",
-          "rules": 665
+          "rules": 666
         },
         {
           "id": "service-linuxdo",
@@ -773,7 +773,7 @@
           "id": "site-category-ai-!cn",
           "path": "rule/Shadowrocket/variants/site-category-ai-!cn.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-category-ai-!cn.list",
-          "sha256": "1549cd65d8b4ea00b4d27cdbc4341ac11295373896fc31f5464bbd7880fd7620",
+          "sha256": "f8f98ac7e0d87f8ab56aa3c7ff433ece73510b2b94bd8f52d9d2c67cc7ad00d5",
           "policy": "AI",
           "rules": 224
         },
@@ -877,7 +877,7 @@
           "id": "site-amazon",
           "path": "rule/Shadowrocket/variants/site-amazon.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-amazon.list",
-          "sha256": "4fd0f05d6a23a367ee83f0ede78818133fda8703abb422054977fd4717856584",
+          "sha256": "29ebacc0caea188afd4ba824ed0b5874b7dde3e99f006fc385b5835d73c85a32",
           "policy": "DIRECT",
           "rules": 1197
         },
@@ -925,7 +925,7 @@
           "id": "site-category-games",
           "path": "rule/Shadowrocket/variants/site-category-games.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-category-games.list",
-          "sha256": "6644c4f9b63e2801627f1bf74e9c56de5375f92365ed925503546dc016752e53",
+          "sha256": "fd36c343fd943ae175cbf3649124cc8f1f0a808f969877b8e2282ecb4570bbf4",
           "policy": "DIRECT",
           "rules": 1112
         },
@@ -941,7 +941,7 @@
           "id": "site-microsoft",
           "path": "rule/Shadowrocket/variants/site-microsoft.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-microsoft.list",
-          "sha256": "a9ad9dcefecd8b75f39c616e2df024be57462f6ec73f55eef6ed990e7535a841",
+          "sha256": "f553f7c981967efe68bae98418e8ab4b245f7a228908005f34df62f01f7d596a",
           "policy": "DIRECT",
           "rules": 763
         },
@@ -949,7 +949,7 @@
           "id": "site-google",
           "path": "rule/Shadowrocket/variants/site-google.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-google.list",
-          "sha256": "b2dbbb7b24856caa287387cc798164447ac09da93f3ec6670e835f24c116a1a5",
+          "sha256": "dc804fd6bbd05f5e2636d3f261b8f991c858cd87f6f0c97b8cdecbe19e2d2e12",
           "policy": "Google",
           "rules": 1079
         },
@@ -957,7 +957,7 @@
           "id": "site-bilibili",
           "path": "rule/Shadowrocket/variants/site-bilibili.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-bilibili.list",
-          "sha256": "dfc74e8b01ee1dee314735a49e4511f7e9a405414c51724195a20b345ed2a9db",
+          "sha256": "5dc2e71949df2ef508fda2b2e500d74cfa985a3d622989267a29ca54b9be24f8",
           "policy": "DIRECT",
           "rules": 53
         },
@@ -989,7 +989,7 @@
           "id": "site-tencent",
           "path": "rule/Shadowrocket/variants/site-tencent.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-tencent.list",
-          "sha256": "8691b8c3e0e501f8dae9827aa5e1f466426546dd992b227e04fc061c9a572a63",
+          "sha256": "b928e112c6bc3dc4bd4bb419c154c31540a140172bbe48c74ef3996363fa1404",
           "policy": "DIRECT",
           "rules": 689
         },
@@ -1037,9 +1037,9 @@
           "id": "ip-facebook",
           "path": "rule/Shadowrocket/variants/ip-facebook.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/ip-facebook.list",
-          "sha256": "a6891900401ad5a370525f51eb43060231fa72486c004b9102bbd8bcb5fe4335",
+          "sha256": "4c3504f1b52a2b8d374dc9ef16d2819d797c00a29837ef3274cce0cf276c6a3a",
           "policy": "影音社交",
-          "rules": 122
+          "rules": 124
         },
         {
           "id": "ip-twitter",
@@ -1053,17 +1053,17 @@
           "id": "ip-google",
           "path": "rule/Shadowrocket/variants/ip-google.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/ip-google.list",
-          "sha256": "36af2b24d20dd16787b53772a65afd8bab8eb6df359e8929b4866430bf42262e",
+          "sha256": "f444ca568ffa2c9f1fd3ff63faa208222d155c6ffcd449ce22f2b5b2c511f301",
           "policy": "Google",
-          "rules": 6915
+          "rules": 6788
         },
         {
           "id": "ip-cn",
           "path": "rule/Shadowrocket/variants/ip-cn.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/ip-cn.list",
-          "sha256": "87895c569d40ce82179224db5218da6cc6544c6cc9ad3a9b13b6329977aecab7",
+          "sha256": "1d51cd6962c2a080a3880a92992b05d5982b4712a138ccdf171e9da8958b39c4",
           "policy": "DIRECT",
-          "rules": 9735
+          "rules": 5402
         },
         {
           "id": "service-gemini",
@@ -1237,9 +1237,9 @@
           "id": "site-geolocation-!cn",
           "path": "rule/Shadowrocket/variants/site-geolocation-!cn.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-geolocation-!cn.list",
-          "sha256": "7ed0b632e4564dd47ea01ff0201593f8161b6485b87b0981286479fa63d23de7",
+          "sha256": "0a6d9c4e30ed4bc0d95afc47af62b3a1ddc07b9c5e417a0b0840d29caf2ac01e",
           "policy": "兜底",
-          "rules": 27247
+          "rules": 27250
         }
       ],
       "adaptations": [
@@ -3247,9 +3247,9 @@
   "service_rules": {
     "v2fly": {
       "repository": "v2fly/domain-list-community",
-      "release": "20261202092231",
-      "commit": "f3813aaebe12433cbbe0489cdc0fdec72e677aa7",
-      "sha256": "bcd4b57094b3cf5ab34b04b5fc1867a630b0851a37701e204bd72f64c7ab9ff3"
+      "release": "20261203122625",
+      "commit": "dbc72aba07463d0fa61f5767079969983d7cd80f",
+      "sha256": "5261ffb39cad4873007c8b2c8432a177e1558b34df008c66456e8db605cb8e94"
     },
     "routing_excluded_upstream_attributes": [
       "ads"
@@ -3788,7 +3788,7 @@
           "service-bbae"
         ],
         "library_key": "groups/category-finance",
-        "rules": 665
+        "rules": 666
       },
       "category-telemetry": {
         "services": [
@@ -21443,17 +21443,17 @@
         },
         "qihoo360": {
           "data_path": "data/services/qihoo360",
-          "data_sha256": "0da083eba53293ff7c8fc932576e169fc535b116336203dde6c318ff58909579",
-          "data_entries": 117,
-          "rules": 117,
+          "data_sha256": "100085749231fe3faf1e979e732b4f56a9f689f5bc6d735d0ae44425d65b61cf",
+          "data_entries": 116,
+          "rules": 116,
           "mihomo": {
             "path": "rule/Mihomo/services/qihoo360.yaml",
-            "sha256": "22287de45186f6bbcb17caf9b7f48d8d6073e432d3250883204df52fbf030f48"
+            "sha256": "38f718977dbbe67220dc692c5a3ebbb65ed8ae9b4a5ed496d17e156b32516b47"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/services/qihoo360.list",
-            "sha256": "f758daf180d31789d1e36ec7fedd7177ca6e90279a75509226a819256ac72227"
+            "sha256": "e68f0b978c4528813c20792a8870be0f67e8c4b473b3f3b7185dc580288c5b94"
           },
           "upstream": "qihoo360"
         },
@@ -28775,17 +28775,17 @@
         },
         "category-bank-ru": {
           "data_path": "data/groups/category-bank-ru",
-          "data_sha256": "e827d94e1ff5e7147f5256bb548c3b9acbb044d08442d67d689793b65f3e9488",
-          "data_entries": 358,
-          "rules": 358,
+          "data_sha256": "3604e36c4435ec3198cb158aa86766e8ecf76afc36e59541bb0de29807379e00",
+          "data_entries": 359,
+          "rules": 359,
           "mihomo": {
             "path": "rule/Mihomo/groups/category-bank-ru.yaml",
-            "sha256": "b4a43c12664fa2130259c95e791d2be63d082b2d448b28c70bbad498bdc5bc31"
+            "sha256": "ebdccc09a93a82367cd8a9bf0c03c8eb85b5ac6773f462f47ce3f3778f4d1259"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/category-bank-ru.list",
-            "sha256": "6baa85addc21f271dc468c2a13179b347198107279be07e91131bc16e1ad84c5"
+            "sha256": "b2b70d32f508d5700a18884db0536dc0fddf991168b5671f00c502ef77452dec"
           },
           "upstream": "category-bank-ru"
         },
@@ -29312,16 +29312,16 @@
         "category-finance": {
           "data_path": "data/groups/category-finance",
           "data_sha256": "623aba28da6f754553a379e4b86dc8b19f661c8bb4c4e308da5309c07a1a2520",
-          "data_entries": 668,
-          "rules": 668,
+          "data_entries": 669,
+          "rules": 669,
           "mihomo": {
             "path": "rule/Mihomo/groups/category-finance.yaml",
-            "sha256": "92cbf55f6d4462414d07e6829aa9de166dfb3f52ddbf9c1a738c70083f57c674"
+            "sha256": "13fb46579cf00d4a6e70c5a9172386f27d117c57a7c7a402ee4fca48eebf5b2d"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/category-finance.list",
-            "sha256": "17e8dc6faf208aa0a6d94cbd95e4f01ef6223b6c0acae349d9e33ba6fad86da5"
+            "sha256": "ab56596e92607037df7ad6360f0ed092baea1a1235017e0e2648e9416536fd5b"
           },
           "upstream": "category-finance",
           "project": "category-finance"
@@ -30235,16 +30235,16 @@
         "category-ru": {
           "data_path": "data/groups/category-ru",
           "data_sha256": "359aca625ce91b52f777522653039e3b09c3fd1178f8c76ada942b89f04163d4",
-          "data_entries": 2456,
-          "rules": 2456,
+          "data_entries": 2457,
+          "rules": 2457,
           "mihomo": {
             "path": "rule/Mihomo/groups/category-ru.yaml",
-            "sha256": "e4df79e3dec48ef6295a9800c6b29169ad094948ceabdcaec60f62ef9bdb693c"
+            "sha256": "718dfd2b9e5c7989e6b6deb88b6207f19acc71fbd0429ca33330559a11a3e9dd"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/category-ru.list",
-            "sha256": "46c0b5444533e087133e5d35d67c1e180e26f63cfa34297c25cb33b81418dbde"
+            "sha256": "bf06645fab7d52f28f5d39e4b27ffc924eab00ec8c9b84e1466ebd9123c6b76a"
           },
           "upstream": "category-ru"
         },
@@ -30637,11 +30637,11 @@
         "cn": {
           "data_path": "data/groups/cn",
           "data_sha256": "cde2f966d1e460ebb29dd1704c3b27bbead70f1c808a944e86a763604935dab2",
-          "data_entries": 8667,
-          "rules": 8667,
+          "data_entries": 8690,
+          "rules": 8690,
           "mihomo": {
             "path": "rule/Mihomo/groups/cn.yaml",
-            "sha256": "5280b9280656fb1ceee8c1a21dc3953a51ac18fbd2e44278e23e67ab8fb71bcf"
+            "sha256": "67bbdb3fd7dd2b9b6be5a41dea91535cc3b93a0d8a86565f8f190212bb5b10cd"
           },
           "shadowrocket": {
             "status": "unavailable",
@@ -30689,11 +30689,11 @@
         "geolocation-!cn": {
           "data_path": "data/groups/geolocation-!cn",
           "data_sha256": "334087c4de442f68a1a9e303a6e62bef05d6540d1cf5676a7ebf7298d7249c2d",
-          "data_entries": 26086,
-          "rules": 26082,
+          "data_entries": 26087,
+          "rules": 26083,
           "mihomo": {
             "path": "rule/Mihomo/groups/geolocation-!cn.yaml",
-            "sha256": "de1c9db91a7340a185ed965c745c47b609a9830153c7c8ccd27e4c7f035991a3"
+            "sha256": "aa44e38f55c5624aa353d93d51e917293ff91f406cd96ecf19bbc40ab78f5046"
           },
           "shadowrocket": {
             "status": "unavailable",
@@ -30863,12 +30863,12 @@
         },
         "geolocation-cn": {
           "data_path": "data/groups/geolocation-cn",
-          "data_sha256": "8a4f775fe9654c8914ae9f7f7bb40ca9c56a324d9f6cacc058ef996cb85df90b",
-          "data_entries": 8636,
-          "rules": 8636,
+          "data_sha256": "02748c6812072340ed3f7b952f34f1f54357186bf37d98301475fcabbbf448ec",
+          "data_entries": 8659,
+          "rules": 8659,
           "mihomo": {
             "path": "rule/Mihomo/groups/geolocation-cn.yaml",
-            "sha256": "b5c11e7902c958962ee90b9b251e44549ee50b943a0499b0ff48a00291495bb7"
+            "sha256": "d62f1a697377ca136c7043abf9ae485efd7a08e757d0d3b77d8b9f34a3800639"
           },
           "shadowrocket": {
             "status": "unavailable",
@@ -31013,33 +31013,33 @@
         },
         "tld-!cn": {
           "data_path": "data/groups/tld-!cn",
-          "data_sha256": "a3b6b6f4ffc6888976e52d39a06fbdae311a7eea4e21ff4522980b8582b0e982",
-          "data_entries": 829,
-          "rules": 829,
+          "data_sha256": "9393157a8830b1502fe2d48db6dfaf0353372b403cc69dbaca22dc69025b19d3",
+          "data_entries": 817,
+          "rules": 817,
           "mihomo": {
             "path": "rule/Mihomo/groups/tld-!cn.yaml",
-            "sha256": "8a3206b8629243a51bcb10f6551775cf7a7ef15730b8e14c55ef64b761e7a8a6"
+            "sha256": "6c0309a32d74942c817b25ad5c45b5953490a016e3995b010410bd1e63328b30"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/tld-!cn.list",
-            "sha256": "c972891267e6a9ba6b7614c9899ddfff08b35e44ed21bcd904b1e9f96e6092e9"
+            "sha256": "5336f98fe596c12be007b9de1042497f27c4c4f9ebd38fc986fcb421c8ed4064"
           },
           "upstream": "tld-!cn"
         },
         "tld-cn": {
           "data_path": "data/groups/tld-cn",
-          "data_sha256": "da01a524db30904460252e44e88e383fbd57824306713b54789b92271301a6c8",
-          "data_entries": 49,
-          "rules": 49,
+          "data_sha256": "570871a99e9f16c07c2d4ce67fadb6059c9196cae65c57c386b9cbfa183f1173",
+          "data_entries": 48,
+          "rules": 48,
           "mihomo": {
             "path": "rule/Mihomo/groups/tld-cn.yaml",
-            "sha256": "c6a3fc4ef9a3ce96b98d45d58d6c523dd5c3ecba39bf3b98bacf89591fdf9d20"
+            "sha256": "d88784307f2d0b890fd58ecbb0f6a18cac6938b79600b5cf3eb746e3e0dcf253"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/tld-cn.list",
-            "sha256": "794646161bc66b305b38252fa3baedcd4e1df44015e69aa433c0129bb86cef5f"
+            "sha256": "6824c789db97365a4993e19906e23f9e236a3f7bf5fe2a561afdcb716497dbe1"
           },
           "upstream": "tld-cn"
         },
@@ -31079,7 +31079,7 @@
     },
     "index": {
       "path": "data/README.md",
-      "sha256": "ccdc2a687deb34b74782bf9e8843b2de1d4005afb2b8aaa0e1dbd9c7188c9e6b"
+      "sha256": "cffb0b94840ef258217cba3fa5c4a4d9eaf7340847ef8f7df2ba129a623a4702"
     }
   }
 }

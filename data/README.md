@@ -1,6 +1,6 @@
 # 规则库索引
 
-固定上游版本 `20261202092231`。
+固定上游版本 `20261203122625`。
 
 服务归入 services，聚合组与通用匹配集合归入 groups。聚合文件的 include 路径以 data/ 为起点。来源与本地补充记录在 manifest.json。
 
@@ -1006,7 +1006,7 @@
 | [services/qcc](services/qcc) | 2 | [YAML](../rule/Mihomo/services/qcc.yaml) | [LIST](../rule/Shadowrocket/services/qcc.list) |
 | [services/qcloud](services/qcloud) | 357 | [YAML](../rule/Mihomo/services/qcloud.yaml) | [LIST](../rule/Shadowrocket/services/qcloud.list) |
 | [services/qianxin](services/qianxin) | 7 | [YAML](../rule/Mihomo/services/qianxin.yaml) | [LIST](../rule/Shadowrocket/services/qianxin.list) |
-| [services/qihoo360](services/qihoo360) | 117 | [YAML](../rule/Mihomo/services/qihoo360.yaml) | [LIST](../rule/Shadowrocket/services/qihoo360.list) |
+| [services/qihoo360](services/qihoo360) | 116 | [YAML](../rule/Mihomo/services/qihoo360.yaml) | [LIST](../rule/Shadowrocket/services/qihoo360.list) |
 | [services/qimao](services/qimao) | 6 | [YAML](../rule/Mihomo/services/qimao.yaml) | [LIST](../rule/Shadowrocket/services/qimao.list) |
 | [services/qingcloud](services/qingcloud) | 6 | [YAML](../rule/Mihomo/services/qingcloud.yaml) | [LIST](../rule/Shadowrocket/services/qingcloud.list) |
 | [services/qingtingfm](services/qingtingfm) | 2 | [YAML](../rule/Mihomo/services/qingtingfm.yaml) | [LIST](../rule/Shadowrocket/services/qingtingfm.list) |
@@ -1463,7 +1463,7 @@
 | [groups/category-bank-ir](groups/category-bank-ir) | 32 | [YAML](../rule/Mihomo/groups/category-bank-ir.yaml) | [LIST](../rule/Shadowrocket/groups/category-bank-ir.list) |
 | [groups/category-bank-jp](groups/category-bank-jp) | 84 | [YAML](../rule/Mihomo/groups/category-bank-jp.yaml) | [LIST](../rule/Shadowrocket/groups/category-bank-jp.list) |
 | [groups/category-bank-mm](groups/category-bank-mm) | 30 | [YAML](../rule/Mihomo/groups/category-bank-mm.yaml) | [LIST](../rule/Shadowrocket/groups/category-bank-mm.list) |
-| [groups/category-bank-ru](groups/category-bank-ru) | 358 | [YAML](../rule/Mihomo/groups/category-bank-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-bank-ru.list) |
+| [groups/category-bank-ru](groups/category-bank-ru) | 359 | [YAML](../rule/Mihomo/groups/category-bank-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-bank-ru.list) |
 | [groups/category-betting-ru](groups/category-betting-ru) | 13 | [YAML](../rule/Mihomo/groups/category-betting-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-betting-ru.list) |
 | [groups/category-blog-cn](groups/category-blog-cn) | 25 | [YAML](../rule/Mihomo/groups/category-blog-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-blog-cn.list) |
 | [groups/category-bourse-ir](groups/category-bourse-ir) | 48 | [YAML](../rule/Mihomo/groups/category-bourse-ir.yaml) | [LIST](../rule/Shadowrocket/groups/category-bourse-ir.list) |
@@ -1495,7 +1495,7 @@
 | [groups/category-entertainment](groups/category-entertainment) | 2185 | [YAML](../rule/Mihomo/groups/category-entertainment.yaml) | 域名正则待适配 |
 | [groups/category-entertainment-cn](groups/category-entertainment-cn) | 962 | [YAML](../rule/Mihomo/groups/category-entertainment-cn.yaml) | 域名正则待适配 |
 | [groups/category-entertainment-ru](groups/category-entertainment-ru) | 35 | [YAML](../rule/Mihomo/groups/category-entertainment-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-entertainment-ru.list) |
-| [groups/category-finance](groups/category-finance) | 668 | [YAML](../rule/Mihomo/groups/category-finance.yaml) | [LIST](../rule/Shadowrocket/groups/category-finance.list) |
+| [groups/category-finance](groups/category-finance) | 669 | [YAML](../rule/Mihomo/groups/category-finance.yaml) | [LIST](../rule/Shadowrocket/groups/category-finance.list) |
 | [groups/category-flight-simulator](groups/category-flight-simulator) | 81 | [YAML](../rule/Mihomo/groups/category-flight-simulator.yaml) | [LIST](../rule/Shadowrocket/groups/category-flight-simulator.list) |
 | [groups/category-food-cn](groups/category-food-cn) | 66 | [YAML](../rule/Mihomo/groups/category-food-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-food-cn.list) |
 | [groups/category-forums](groups/category-forums) | 114 | [YAML](../rule/Mihomo/groups/category-forums.yaml) | [LIST](../rule/Shadowrocket/groups/category-forums.list) |
@@ -1543,7 +1543,7 @@
 | [groups/category-public-tracker](groups/category-public-tracker) | 262 | [YAML](../rule/Mihomo/groups/category-public-tracker.yaml) | [LIST](../rule/Shadowrocket/groups/category-public-tracker.list) |
 | [groups/category-remote-control](groups/category-remote-control) | 8 | [YAML](../rule/Mihomo/groups/category-remote-control.yaml) | [LIST](../rule/Shadowrocket/groups/category-remote-control.list) |
 | [groups/category-retail-ru](groups/category-retail-ru) | 82 | [YAML](../rule/Mihomo/groups/category-retail-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-retail-ru.list) |
-| [groups/category-ru](groups/category-ru) | 2456 | [YAML](../rule/Mihomo/groups/category-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-ru.list) |
+| [groups/category-ru](groups/category-ru) | 2457 | [YAML](../rule/Mihomo/groups/category-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-ru.list) |
 | [groups/category-scholar-!cn](groups/category-scholar-!cn) | 485 | [YAML](../rule/Mihomo/groups/category-scholar-!cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-scholar-!cn.list) |
 | [groups/category-scholar-cn](groups/category-scholar-cn) | 96 | [YAML](../rule/Mihomo/groups/category-scholar-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-scholar-cn.list) |
 | [groups/category-scholar-hk](groups/category-scholar-hk) | 33 | [YAML](../rule/Mihomo/groups/category-scholar-hk.yaml) | [LIST](../rule/Shadowrocket/groups/category-scholar-hk.list) |
@@ -1568,11 +1568,11 @@
 | [groups/category-vpnservices](groups/category-vpnservices) | 69 | [YAML](../rule/Mihomo/groups/category-vpnservices.yaml) | [LIST](../rule/Shadowrocket/groups/category-vpnservices.list) |
 | [groups/category-web-archive](groups/category-web-archive) | 18 | [YAML](../rule/Mihomo/groups/category-web-archive.yaml) | [LIST](../rule/Shadowrocket/groups/category-web-archive.list) |
 | [groups/category-wiki-cn](groups/category-wiki-cn) | 15 | [YAML](../rule/Mihomo/groups/category-wiki-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-wiki-cn.list) |
-| [groups/cn](groups/cn) | 8667 | [YAML](../rule/Mihomo/groups/cn.yaml) | 域名正则待适配 |
+| [groups/cn](groups/cn) | 8690 | [YAML](../rule/Mihomo/groups/cn.yaml) | 域名正则待适配 |
 | [groups/connectivity-check](groups/connectivity-check) | 28 | [YAML](../rule/Mihomo/groups/connectivity-check.yaml) | [LIST](../rule/Shadowrocket/groups/connectivity-check.list) |
 | [groups/finance-proxy](groups/finance-proxy) | 34 | [YAML](../rule/Mihomo/groups/finance-proxy.yaml) | [LIST](../rule/Shadowrocket/groups/finance-proxy.list) |
-| [groups/geolocation-!cn](groups/geolocation-!cn) | 26086 | [YAML](../rule/Mihomo/groups/geolocation-!cn.yaml) | 域名正则待适配 |
-| [groups/geolocation-cn](groups/geolocation-cn) | 8636 | [YAML](../rule/Mihomo/groups/geolocation-cn.yaml) | 域名正则待适配 |
+| [groups/geolocation-!cn](groups/geolocation-!cn) | 26087 | [YAML](../rule/Mihomo/groups/geolocation-!cn.yaml) | 域名正则待适配 |
+| [groups/geolocation-cn](groups/geolocation-cn) | 8659 | [YAML](../rule/Mihomo/groups/geolocation-cn.yaml) | 域名正则待适配 |
 | [groups/google-registry-tld](groups/google-registry-tld) | 20 | [YAML](../rule/Mihomo/groups/google-registry-tld.yaml) | [LIST](../rule/Shadowrocket/groups/google-registry-tld.list) |
 | [groups/goproxy](groups/goproxy) | 2 | [YAML](../rule/Mihomo/groups/goproxy.yaml) | [LIST](../rule/Shadowrocket/groups/goproxy.list) |
 | [groups/misskey-universe](groups/misskey-universe) | 32 | [YAML](../rule/Mihomo/groups/misskey-universe.yaml) | [LIST](../rule/Shadowrocket/groups/misskey-universe.list) |
@@ -1581,7 +1581,7 @@
 | [groups/telemetry](groups/telemetry) | 7 | [YAML](../rule/Mihomo/groups/telemetry.yaml) | [LIST](../rule/Shadowrocket/groups/telemetry.list) |
 | [groups/test](groups/test) | 1 | [YAML](../rule/Mihomo/groups/test.yaml) | [LIST](../rule/Shadowrocket/groups/test.list) |
 | [groups/test-ipv6](groups/test-ipv6) | 36 | [YAML](../rule/Mihomo/groups/test-ipv6.yaml) | [LIST](../rule/Shadowrocket/groups/test-ipv6.list) |
-| [groups/tld-!cn](groups/tld-!cn) | 829 | [YAML](../rule/Mihomo/groups/tld-!cn.yaml) | [LIST](../rule/Shadowrocket/groups/tld-!cn.list) |
-| [groups/tld-cn](groups/tld-cn) | 49 | [YAML](../rule/Mihomo/groups/tld-cn.yaml) | [LIST](../rule/Shadowrocket/groups/tld-cn.list) |
+| [groups/tld-!cn](groups/tld-!cn) | 817 | [YAML](../rule/Mihomo/groups/tld-!cn.yaml) | [LIST](../rule/Shadowrocket/groups/tld-!cn.list) |
+| [groups/tld-cn](groups/tld-cn) | 48 | [YAML](../rule/Mihomo/groups/tld-cn.yaml) | [LIST](../rule/Shadowrocket/groups/tld-cn.list) |
 | [groups/tld-opennic](groups/tld-opennic) | 28 | [YAML](../rule/Mihomo/groups/tld-opennic.yaml) | [LIST](../rule/Shadowrocket/groups/tld-opennic.list) |
 | [groups/tld-ru](groups/tld-ru) | 11 | [YAML](../rule/Mihomo/groups/tld-ru.yaml) | [LIST](../rule/Shadowrocket/groups/tld-ru.list) |
