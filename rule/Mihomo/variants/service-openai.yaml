@@ -8,6 +8,8 @@
   - "DOMAIN-SUFFIX,oaiusercontent.com"
   - "DOMAIN-SUFFIX,openai.com"
   - "DOMAIN-SUFFIX,openai.org"
+  - "DOMAIN-SUFFIX,openaimerge.com"
+  - "DOMAIN-SUFFIX,searchgpt.com"
   - "DOMAIN-SUFFIX,sora.com"
   - "DOMAIN-SUFFIX,openai.com.cdn.cloudflare.net"
   - "DOMAIN,openaiapi-site.azureedge.net"

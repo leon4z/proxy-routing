@@ -138,6 +138,7 @@ DOMAIN,roovza-launches.appsflyersdk.com
 DOMAIN,roovza.inapps.appsflyersdk.com
 DOMAIN,roovza.launches.appsflyersdk.com
 DOMAIN,roovza.skadsdk.appsflyersdk.com
+DOMAIN-SUFFIX,analytics.tiktok.com
 DOMAIN-SUFFIX,ccbintl.com.hk
 DOMAIN-SUFFIX,ccbseoul.com
 DOMAIN-SUFFIX,speedtest.hk.chinamobile.com
@@ -187,6 +188,7 @@ DOMAIN-SUFFIX,esp32.com
 DOMAIN-SUFFIX,esp8266.com
 DOMAIN-SUFFIX,espressif.com
 DOMAIN-SUFFIX,dbankcloud.ru
+DOMAIN-SUFFIX,dt.dbankcloud.ru
 DOMAIN-SUFFIX,huaweicloud-dns.net
 DOMAIN-SUFFIX,huaweicloud-dns.org
 DOMAIN-SUFFIX,ae-ad-1.myhuaweicloud.com
@@ -308,6 +310,7 @@ DOMAIN-SUFFIX,tencent.com.hk
 DOMAIN-SUFFIX,wetv.vip
 DOMAIN-SUFFIX,wetvinfo.com
 DOMAIN,wetv.qq.com
+DOMAIN-SUFFIX,htrace.wetvinfo.com
 DOMAIN-SUFFIX,intltencentcos.com
 DOMAIN-SUFFIX,ap-hongkong.myqcloud.com
 DOMAIN-SUFFIX,ap-singapore.myqcloud.com
