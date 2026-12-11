@@ -43,6 +43,7 @@ include:services/picacg @ads
 include:services/pikpak @ads
 include:services/pixiv @ads
 include:services/qihoo360 @ads
+include:services/qingtingfm @ads
 include:services/rostelecom @ads
 include:services/samsung @ads
 include:services/sber @ads

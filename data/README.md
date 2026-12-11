@@ -1,6 +1,6 @@
 # 规则库索引
 
-固定上游版本 `20261209110047`。
+固定上游版本 `20261210040053`。
 
 服务归入 services，聚合组与通用匹配集合归入 groups。聚合文件的 include 路径以 data/ 为起点。来源与本地补充记录在 manifest.json。
 
@@ -1009,7 +1009,7 @@
 | [services/qihoo360](services/qihoo360) | 116 | [YAML](../rule/Mihomo/services/qihoo360.yaml) | [LIST](../rule/Shadowrocket/services/qihoo360.list) |
 | [services/qimao](services/qimao) | 6 | [YAML](../rule/Mihomo/services/qimao.yaml) | [LIST](../rule/Shadowrocket/services/qimao.list) |
 | [services/qingcloud](services/qingcloud) | 6 | [YAML](../rule/Mihomo/services/qingcloud.yaml) | [LIST](../rule/Shadowrocket/services/qingcloud.list) |
-| [services/qingtingfm](services/qingtingfm) | 2 | [YAML](../rule/Mihomo/services/qingtingfm.yaml) | [LIST](../rule/Shadowrocket/services/qingtingfm.list) |
+| [services/qingtingfm](services/qingtingfm) | 9 | [YAML](../rule/Mihomo/services/qingtingfm.yaml) | [LIST](../rule/Shadowrocket/services/qingtingfm.list) |
 | [services/qiniu](services/qiniu) | 10 | [YAML](../rule/Mihomo/services/qiniu.yaml) | [LIST](../rule/Shadowrocket/services/qiniu.list) |
 | [services/qixin](services/qixin) | 1 | [YAML](../rule/Mihomo/services/qixin.yaml) | [LIST](../rule/Shadowrocket/services/qixin.list) |
 | [services/qnap](services/qnap) | 8 | [YAML](../rule/Mihomo/services/qnap.yaml) | [LIST](../rule/Shadowrocket/services/qnap.list) |
@@ -1447,9 +1447,9 @@
 | [groups/ai](groups/ai) | 236 | [YAML](../rule/Mihomo/groups/ai.yaml) | 域名正则待适配 |
 | [groups/anime](groups/anime) | 21 | [YAML](../rule/Mihomo/groups/anime.yaml) | [LIST](../rule/Shadowrocket/groups/anime.list) |
 | [groups/category-acg](groups/category-acg) | 9 | [YAML](../rule/Mihomo/groups/category-acg.yaml) | [LIST](../rule/Shadowrocket/groups/category-acg.list) |
-| [groups/category-ads](groups/category-ads) | 852 | [YAML](../rule/Mihomo/groups/category-ads.yaml) | 域名正则待适配 |
-| [groups/category-ads-all](groups/category-ads-all) | 912 | [YAML](../rule/Mihomo/groups/category-ads-all.yaml) | 域名正则待适配 |
-| [groups/category-ads-and-telemetry](groups/category-ads-and-telemetry) | 893 | [YAML](../rule/Mihomo/groups/category-ads-and-telemetry.yaml) | 域名正则待适配 |
+| [groups/category-ads](groups/category-ads) | 858 | [YAML](../rule/Mihomo/groups/category-ads.yaml) | 域名正则待适配 |
+| [groups/category-ads-all](groups/category-ads-all) | 918 | [YAML](../rule/Mihomo/groups/category-ads-all.yaml) | 域名正则待适配 |
+| [groups/category-ads-and-telemetry](groups/category-ads-and-telemetry) | 899 | [YAML](../rule/Mihomo/groups/category-ads-and-telemetry.yaml) | 域名正则待适配 |
 | [groups/category-ads-ir](groups/category-ads-ir) | 7 | [YAML](../rule/Mihomo/groups/category-ads-ir.yaml) | [LIST](../rule/Shadowrocket/groups/category-ads-ir.list) |
 | [groups/category-ai-!cn](groups/category-ai-!cn) | 230 | [YAML](../rule/Mihomo/groups/category-ai-!cn.yaml) | 域名正则待适配 |
 | [groups/category-ai-chat-!cn](groups/category-ai-chat-!cn) | 230 | [YAML](../rule/Mihomo/groups/category-ai-chat-!cn.yaml) | 域名正则待适配 |
@@ -1493,7 +1493,7 @@
 | [groups/category-enhance-gaming](groups/category-enhance-gaming) | 18 | [YAML](../rule/Mihomo/groups/category-enhance-gaming.yaml) | [LIST](../rule/Shadowrocket/groups/category-enhance-gaming.list) |
 | [groups/category-enterprise-query-platform-cn](groups/category-enterprise-query-platform-cn) | 13 | [YAML](../rule/Mihomo/groups/category-enterprise-query-platform-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-enterprise-query-platform-cn.list) |
 | [groups/category-entertainment](groups/category-entertainment) | 2185 | [YAML](../rule/Mihomo/groups/category-entertainment.yaml) | 域名正则待适配 |
-| [groups/category-entertainment-cn](groups/category-entertainment-cn) | 962 | [YAML](../rule/Mihomo/groups/category-entertainment-cn.yaml) | 域名正则待适配 |
+| [groups/category-entertainment-cn](groups/category-entertainment-cn) | 969 | [YAML](../rule/Mihomo/groups/category-entertainment-cn.yaml) | 域名正则待适配 |
 | [groups/category-entertainment-ru](groups/category-entertainment-ru) | 35 | [YAML](../rule/Mihomo/groups/category-entertainment-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-entertainment-ru.list) |
 | [groups/category-finance](groups/category-finance) | 669 | [YAML](../rule/Mihomo/groups/category-finance.yaml) | [LIST](../rule/Shadowrocket/groups/category-finance.list) |
 | [groups/category-flight-simulator](groups/category-flight-simulator) | 81 | [YAML](../rule/Mihomo/groups/category-flight-simulator.yaml) | [LIST](../rule/Shadowrocket/groups/category-flight-simulator.list) |
@@ -1568,11 +1568,11 @@
 | [groups/category-vpnservices](groups/category-vpnservices) | 69 | [YAML](../rule/Mihomo/groups/category-vpnservices.yaml) | [LIST](../rule/Shadowrocket/groups/category-vpnservices.list) |
 | [groups/category-web-archive](groups/category-web-archive) | 18 | [YAML](../rule/Mihomo/groups/category-web-archive.yaml) | [LIST](../rule/Shadowrocket/groups/category-web-archive.list) |
 | [groups/category-wiki-cn](groups/category-wiki-cn) | 15 | [YAML](../rule/Mihomo/groups/category-wiki-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-wiki-cn.list) |
-| [groups/cn](groups/cn) | 8685 | [YAML](../rule/Mihomo/groups/cn.yaml) | 域名正则待适配 |
+| [groups/cn](groups/cn) | 8692 | [YAML](../rule/Mihomo/groups/cn.yaml) | 域名正则待适配 |
 | [groups/connectivity-check](groups/connectivity-check) | 28 | [YAML](../rule/Mihomo/groups/connectivity-check.yaml) | [LIST](../rule/Shadowrocket/groups/connectivity-check.list) |
 | [groups/finance-proxy](groups/finance-proxy) | 34 | [YAML](../rule/Mihomo/groups/finance-proxy.yaml) | [LIST](../rule/Shadowrocket/groups/finance-proxy.list) |
 | [groups/geolocation-!cn](groups/geolocation-!cn) | 26096 | [YAML](../rule/Mihomo/groups/geolocation-!cn.yaml) | 域名正则待适配 |
-| [groups/geolocation-cn](groups/geolocation-cn) | 8654 | [YAML](../rule/Mihomo/groups/geolocation-cn.yaml) | 域名正则待适配 |
+| [groups/geolocation-cn](groups/geolocation-cn) | 8661 | [YAML](../rule/Mihomo/groups/geolocation-cn.yaml) | 域名正则待适配 |
 | [groups/google-registry-tld](groups/google-registry-tld) | 20 | [YAML](../rule/Mihomo/groups/google-registry-tld.yaml) | [LIST](../rule/Shadowrocket/groups/google-registry-tld.list) |
 | [groups/goproxy](groups/goproxy) | 2 | [YAML](../rule/Mihomo/groups/goproxy.yaml) | [LIST](../rule/Shadowrocket/groups/goproxy.list) |
 | [groups/misskey-universe](groups/misskey-universe) | 32 | [YAML](../rule/Mihomo/groups/misskey-universe.yaml) | [LIST](../rule/Shadowrocket/groups/misskey-universe.list) |
