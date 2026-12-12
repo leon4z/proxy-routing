@@ -52,6 +52,7 @@ include:services/ruby
 include:services/rust
 include:services/scala
 include:services/sentry
+include:services/sourceforge
 include:services/sourcehut
 include:services/stackexchange
 include:services/strikingly

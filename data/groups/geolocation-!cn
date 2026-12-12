@@ -160,7 +160,6 @@ include:services/sb
 include:services/setapp
 include:services/sharethis
 include:services/slideshare
-include:services/sourceforge
 include:services/squareup
 include:services/startpage
 include:services/steemit
