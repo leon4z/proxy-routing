@@ -851,6 +851,14 @@
     "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/longbridge.yaml"
     "interval": 86400
     "proxy": "DIRECT"
+  "service-schwab":
+    "type": "http"
+    "behavior": "classical"
+    "format": "yaml"
+    "path": "./rules/service-schwab.yaml"
+    "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/schwab.yaml"
+    "interval": 86400
+    "proxy": "DIRECT"
   "service-itiger":
     "type": "http"
     "behavior": "classical"

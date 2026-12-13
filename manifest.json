@@ -27,7 +27,7 @@
   },
   "outputs": {
     "config/Mihomo": {
-      "rules": 160129,
+      "rules": 160147,
       "groups": 19,
       "inventory_bound": false,
       "regex": 174,
@@ -76,9 +76,9 @@
           "id": "category-finance-proxy",
           "path": "rule/Mihomo/groups/finance-proxy.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/groups/finance-proxy.yaml",
-          "sha256": "edac8141f2474ba1232cfb8372d81576533298aee706e7a0ea05e17eee4665f6",
+          "sha256": "4056f46ad00c74e2dc8b5802d1e7d7391d49fac1cec4e9bd1ca2894a6ae222a3",
           "behavior": "classical",
-          "rules": 34
+          "rules": 43
         },
         {
           "id": "site-paypal",
@@ -601,6 +601,14 @@
           "rules": 12
         },
         {
+          "id": "service-schwab",
+          "path": "rule/Mihomo/services/schwab.yaml",
+          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/schwab.yaml",
+          "sha256": "e17b24d775cc92cf3639e50018269d68ea95145faa9545f1383197713b30f6f3",
+          "behavior": "classical",
+          "rules": 9
+        },
+        {
           "id": "service-itiger",
           "path": "rule/Mihomo/services/itiger.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/itiger.yaml",
@@ -642,10 +650,10 @@
         }
       ],
       "config_path": "config/Mihomo/Proxy-Routing.yaml",
-      "config_sha256": "f384780f0290eb2a47198d54a4dbb04dde1ff8dccc7163032811194cc0293c4d"
+      "config_sha256": "4eba1cab01e7bce544d511dbd391dce1327f97435bc29d23820be2121d94de70"
     },
     "config/Shadowrocket": {
-      "rules": 161055,
+      "rules": 161073,
       "config_rules": 88,
       "groups": 24,
       "remote_rule_sets": [
@@ -693,9 +701,9 @@
           "id": "category-finance-proxy",
           "path": "rule/Shadowrocket/groups/finance-proxy.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/groups/finance-proxy.list",
-          "sha256": "43b1abb6200e4fa16e306bb63122aeaebd56c6df9cdd3c5bd9e1a0ff13356d25",
+          "sha256": "efcf4329522d23abbbd5a1709136e59d7a8fa9df0ab73555c7ad6a64b3b5f001",
           "policy": "金融·代理",
-          "rules": 34
+          "rules": 43
         },
         {
           "id": "site-paypal",
@@ -1216,6 +1224,14 @@
           "sha256": "7b67fb7bf12d4112c6acb6b358fcd69cdc179966fe2b40542e1b527e09fdb090",
           "policy": "默认代理",
           "rules": 12
+        },
+        {
+          "id": "service-schwab",
+          "path": "rule/Shadowrocket/services/schwab.list",
+          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/services/schwab.list",
+          "sha256": "1cc4e48f30cf887f158797ab04247a08f2dba7c2c0128e3e0d8ff98c3a62c857",
+          "policy": "默认代理",
+          "rules": 9
         },
         {
           "id": "service-itiger",
@@ -3726,6 +3742,11 @@
         "library_key": "services/longbridge",
         "rules": 12
       },
+      "service-schwab": {
+        "upstream": "schwab",
+        "library_key": "services/schwab",
+        "rules": 9
+      },
       "service-itiger": {
         "upstream": "itiger",
         "library_key": "services/itiger",
@@ -3825,10 +3846,11 @@
           "service-ayabank",
           "service-sevnb",
           "service-uralfd",
-          "service-hsbc-hk"
+          "service-hsbc-hk",
+          "service-schwab"
         ],
         "library_key": "groups/finance-proxy",
-        "rules": 34
+        "rules": 43
       }
     },
     "upstream_lists": {
@@ -22575,7 +22597,8 @@
             "path": "rule/Shadowrocket/services/schwab.list",
             "sha256": "1cc4e48f30cf887f158797ab04247a08f2dba7c2c0128e3e0d8ff98c3a62c857"
           },
-          "upstream": "schwab"
+          "upstream": "schwab",
+          "project": "service-schwab"
         },
         "sci": {
           "data_path": "data/services/sci",
@@ -30688,17 +30711,17 @@
         },
         "finance-proxy": {
           "data_path": "data/groups/finance-proxy",
-          "data_sha256": "c5b93cb86b549810d9ee91307a12b0f1f7aa7d4341df2df4d3f8b3d352e930ac",
-          "data_entries": 34,
-          "rules": 34,
+          "data_sha256": "ccf7c5bfe3766462d7699d081fd76ed053e02192c9ec1bf87a35731d511e96ef",
+          "data_entries": 43,
+          "rules": 43,
           "mihomo": {
             "path": "rule/Mihomo/groups/finance-proxy.yaml",
-            "sha256": "edac8141f2474ba1232cfb8372d81576533298aee706e7a0ea05e17eee4665f6"
+            "sha256": "4056f46ad00c74e2dc8b5802d1e7d7391d49fac1cec4e9bd1ca2894a6ae222a3"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/finance-proxy.list",
-            "sha256": "43b1abb6200e4fa16e306bb63122aeaebd56c6df9cdd3c5bd9e1a0ff13356d25"
+            "sha256": "efcf4329522d23abbbd5a1709136e59d7a8fa9df0ab73555c7ad6a64b3b5f001"
           },
           "project": "category-finance-proxy"
         },
@@ -31095,7 +31118,7 @@
     },
     "index": {
       "path": "data/README.md",
-      "sha256": "08a43361a1c3c1db2ffed5cc936e21010606d41e795b52aaba66da7a6ab37550"
+      "sha256": "94ee14b0606c1b0581d463b5849683a729568bcdfee5f52eeef7b760c237114b"
     }
   }
 }
