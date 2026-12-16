@@ -1,10 +1,11 @@
 DOMAIN,yt3.googleusercontent.com
 DOMAIN-SUFFIX,youtube
-DOMAIN-SUFFIX,youtube.ru
-DOMAIN-SUFFIX,youtube.iq
+DOMAIN-SUFFIX,youtube.sa
+DOMAIN-SUFFIX,youtube.by
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,withyoutube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,youtube-3rd-party.com
 DOMAIN-SUFFIX,youtube-nocookie.com
 DOMAIN-SUFFIX,yt.be
 DOMAIN-SUFFIX,youtube.ae
@@ -17,7 +18,7 @@ DOMAIN-SUFFIX,youtube.be
 DOMAIN-SUFFIX,youtube.bg
 DOMAIN-SUFFIX,youtube.bh
 DOMAIN-SUFFIX,youtube.bo
-DOMAIN-SUFFIX,youtube.by
+DOMAIN-SUFFIX,youtube.rs
 DOMAIN-SUFFIX,youtube.ca
 DOMAIN-SUFFIX,youtube.cat
 DOMAIN-SUFFIX,youtube.ch
@@ -33,7 +34,7 @@ DOMAIN-SUFFIX,youtubefanfest.com
 DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,youtube.vn
 DOMAIN-SUFFIX,youtube.uy
-DOMAIN-SUFFIX,youtube.ug
+DOMAIN-SUFFIX,youtube.ru
 DOMAIN-SUFFIX,youtube.ua
 DOMAIN-SUFFIX,youtube.tv
 DOMAIN-SUFFIX,youtube.tn
@@ -46,11 +47,11 @@ DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtube.si
 DOMAIN-SUFFIX,youtube.sg
 DOMAIN-SUFFIX,youtube.se
-DOMAIN-SUFFIX,youtube.sa
 DOMAIN-SUFFIX,youtube.ee
+DOMAIN-SUFFIX,youtube.ug
 DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,youtube.lk
 DOMAIN-SUFFIX,youtube.qa
-DOMAIN-SUFFIX,youtube.rs
 DOMAIN-SUFFIX,youtube.pt
 DOMAIN-SUFFIX,youtube.pr
 DOMAIN-SUFFIX,youtube.pl
@@ -73,7 +74,7 @@ DOMAIN-SUFFIX,youtube.ly
 DOMAIN-SUFFIX,youtube.lv
 DOMAIN-SUFFIX,youtube.lu
 DOMAIN-SUFFIX,youtube.lt
-DOMAIN-SUFFIX,youtube.lk
+DOMAIN-SUFFIX,youtube.ro
 DOMAIN-SUFFIX,youtube.la
 DOMAIN-SUFFIX,youtube.kz
 DOMAIN-SUFFIX,youtube.kr
@@ -81,7 +82,7 @@ DOMAIN-SUFFIX,youtube.jp
 DOMAIN-SUFFIX,youtube.jo
 DOMAIN-SUFFIX,youtube.it
 DOMAIN-SUFFIX,youtube.is
-DOMAIN-SUFFIX,youtube.ro
+DOMAIN-SUFFIX,youtube.iq
 DOMAIN-SUFFIX,youtube.in
 DOMAIN-SUFFIX,youtube.ie
 DOMAIN-SUFFIX,youtube.hu

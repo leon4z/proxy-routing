@@ -1,4 +1,6 @@
 "payload":
+  - "DOMAIN-SUFFIX,51.la"
+  - "DOMAIN-SUFFIX,flurry.com"
   - "DOMAIN,apilog-web.acfun.cn"
   - "DOMAIN-SUFFIX,adobestats.io"
   - "DOMAIN-SUFFIX,akstat.io"
