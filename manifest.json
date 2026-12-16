@@ -18,7 +18,8 @@
     "ios.linux.do": "优先直连",
     "cdn.ldstatic.com": "优先直连",
     "linuxdo.org": "优先直连",
-    "ibkr.com.cn": "优先直连",
+    "ibkr.com.cn": "金融·代理",
+    "www.interactivebrokers.com": "金融·代理",
     "bbae.com": "优先直连",
     "futunn.com": "优先直连",
     "moomoo.com": "金融·代理",
@@ -27,7 +28,7 @@
   },
   "outputs": {
     "config/Mihomo": {
-      "rules": 160169,
+      "rules": 160192,
       "groups": 19,
       "inventory_bound": false,
       "regex": 174,
@@ -73,12 +74,20 @@
           "rules": 23
         },
         {
+          "id": "service-ibkr",
+          "path": "rule/Mihomo/services/ibkr.yaml",
+          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/ibkr.yaml",
+          "sha256": "8d61037109f6e7e4aa7392483e6208e341df3447117538e3c1fc34aa7afc4006",
+          "behavior": "classical",
+          "rules": 23
+        },
+        {
           "id": "category-finance-proxy",
           "path": "rule/Mihomo/groups/finance-proxy.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/groups/finance-proxy.yaml",
-          "sha256": "4056f46ad00c74e2dc8b5802d1e7d7391d49fac1cec4e9bd1ca2894a6ae222a3",
+          "sha256": "f2c3b4329fd9a70a752c73083c548ac1726645305c3f9c6c71e9c928dd53af3e",
           "behavior": "classical",
-          "rules": 43
+          "rules": 66
         },
         {
           "id": "site-paypal",
@@ -473,14 +482,6 @@
           "rules": 5
         },
         {
-          "id": "service-ibkr",
-          "path": "rule/Mihomo/services/ibkr.yaml",
-          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/ibkr.yaml",
-          "sha256": "8d61037109f6e7e4aa7392483e6208e341df3447117538e3c1fc34aa7afc4006",
-          "behavior": "classical",
-          "rules": 23
-        },
-        {
           "id": "service-bbae",
           "path": "rule/Mihomo/services/bbae.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/bbae.yaml",
@@ -650,11 +651,11 @@
         }
       ],
       "config_path": "config/Mihomo/Proxy-Routing.yaml",
-      "config_sha256": "4eba1cab01e7bce544d511dbd391dce1327f97435bc29d23820be2121d94de70"
+      "config_sha256": "488238ca3299614d53dee931fe1d06f8f425bec6df1e7ca303ca5f0a6b4a44bb"
     },
     "config/Shadowrocket": {
-      "rules": 161095,
-      "config_rules": 88,
+      "rules": 161118,
+      "config_rules": 89,
       "groups": 24,
       "remote_rule_sets": [
         {
@@ -698,12 +699,20 @@
           "rules": 23
         },
         {
+          "id": "service-ibkr",
+          "path": "rule/Shadowrocket/services/ibkr.list",
+          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/services/ibkr.list",
+          "sha256": "6449a5b023d416b79b451c20f30b3c19c7bb92b95fa5c646810c63590fe0af44",
+          "policy": "金融·代理",
+          "rules": 23
+        },
+        {
           "id": "category-finance-proxy",
           "path": "rule/Shadowrocket/groups/finance-proxy.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/groups/finance-proxy.list",
-          "sha256": "efcf4329522d23abbbd5a1709136e59d7a8fa9df0ab73555c7ad6a64b3b5f001",
+          "sha256": "2e1b500622df1d94251bd0c0491cda6b321e35a44069cf4edb4ea34bbd54c915",
           "policy": "金融·代理",
-          "rules": 43
+          "rules": 66
         },
         {
           "id": "site-paypal",
@@ -1096,14 +1105,6 @@
           "sha256": "c96090fa0c73a439a93440c22a8af0bad1bf15983651692fa00b90139b847114",
           "policy": "默认代理",
           "rules": 5
-        },
-        {
-          "id": "service-ibkr",
-          "path": "rule/Shadowrocket/services/ibkr.list",
-          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/services/ibkr.list",
-          "sha256": "6449a5b023d416b79b451c20f30b3c19c7bb92b95fa5c646810c63590fe0af44",
-          "policy": "默认代理",
-          "rules": 23
         },
         {
           "id": "service-bbae",
@@ -3257,7 +3258,7 @@
         }
       ],
       "config_path": "config/Shadowrocket/Proxy-Routing.conf",
-      "config_sha256": "733fa301f155082d3267af3388f90d95a83c735d31a4c300d876c0b463200df9"
+      "config_sha256": "1948c52ed54e1f11ef11166a8c1cb735804dc0218d4ff11f6c51923305c1e39a"
     }
   },
   "service_rules": {
@@ -3847,10 +3848,11 @@
           "service-sevnb",
           "service-uralfd",
           "service-hsbc-hk",
-          "service-schwab"
+          "service-schwab",
+          "service-ibkr"
         ],
         "library_key": "groups/finance-proxy",
-        "rules": 43
+        "rules": 66
       }
     },
     "upstream_lists": {
@@ -30709,17 +30711,17 @@
         },
         "finance-proxy": {
           "data_path": "data/groups/finance-proxy",
-          "data_sha256": "ccf7c5bfe3766462d7699d081fd76ed053e02192c9ec1bf87a35731d511e96ef",
-          "data_entries": 43,
-          "rules": 43,
+          "data_sha256": "0cb580b7c75261ea316a64f83fe1fbdda7ca3131354f19b4e10f9d1484656d0b",
+          "data_entries": 66,
+          "rules": 66,
           "mihomo": {
             "path": "rule/Mihomo/groups/finance-proxy.yaml",
-            "sha256": "4056f46ad00c74e2dc8b5802d1e7d7391d49fac1cec4e9bd1ca2894a6ae222a3"
+            "sha256": "f2c3b4329fd9a70a752c73083c548ac1726645305c3f9c6c71e9c928dd53af3e"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/finance-proxy.list",
-            "sha256": "efcf4329522d23abbbd5a1709136e59d7a8fa9df0ab73555c7ad6a64b3b5f001"
+            "sha256": "2e1b500622df1d94251bd0c0491cda6b321e35a44069cf4edb4ea34bbd54c915"
           },
           "project": "category-finance-proxy"
         },
@@ -31115,7 +31117,7 @@
     },
     "index": {
       "path": "data/README.md",
-      "sha256": "96d57b80a6e73d53de1666750eda5a019c1f6d5d9e97e247c82d462ef74f9934"
+      "sha256": "f1b0d2d4185eae88af7d0fbd2442416c70390ea4d5008c4ff5bf11aae33fcdfb"
     }
   }
 }

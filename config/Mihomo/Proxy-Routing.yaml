@@ -323,6 +323,14 @@
     "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/service-openai.yaml"
     "interval": 86400
     "proxy": "DIRECT"
+  "service-ibkr":
+    "type": "http"
+    "behavior": "classical"
+    "format": "yaml"
+    "path": "./rules/service-ibkr.yaml"
+    "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/ibkr.yaml"
+    "interval": 86400
+    "proxy": "DIRECT"
   "category-finance-proxy":
     "type": "http"
     "behavior": "classical"
@@ -723,14 +731,6 @@
     "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/cursor.yaml"
     "interval": 86400
     "proxy": "DIRECT"
-  "service-ibkr":
-    "type": "http"
-    "behavior": "classical"
-    "format": "yaml"
-    "path": "./rules/service-ibkr.yaml"
-    "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/ibkr.yaml"
-    "interval": 86400
-    "proxy": "DIRECT"
   "service-bbae":
     "type": "http"
     "behavior": "classical"
@@ -931,7 +931,7 @@
   - "AND,((NETWORK,udp),(DOMAIN,cp4.cloudflare.com)),REJECT"
   - "DOMAIN,apple-relay.apple.com,Apple"
   - "AND,((NETWORK,udp),(DOMAIN,apple-relay.apple.com)),REJECT"
-  - "AND,((NETWORK,udp),(DST-PORT,443),(OR,((RULE-SET,service-claude),(RULE-SET,category-ai),(RULE-SET,site-google),(RULE-SET,ip-google,no-resolve),(DOMAIN-SUFFIX,claude.app),(DOMAIN-SUFFIX,cursorvm.com),(DOMAIN-SUFFIX,browserleaks.com)))),REJECT"
+  - "AND,((NETWORK,udp),(DST-PORT,443),(OR,((RULE-SET,service-claude),(RULE-SET,service-ibkr),(RULE-SET,category-ai),(RULE-SET,site-google),(RULE-SET,ip-google,no-resolve),(DOMAIN-SUFFIX,claude.app),(DOMAIN-SUFFIX,cursorvm.com),(DOMAIN-SUFFIX,browserleaks.com)))),REJECT"
   - "AND,((NETWORK,udp),(DST-PORT,443),(OR,((DOMAIN,ecomuser.snssdk.com),(DOMAIN,is.snssdk.com),(RULE-SET,site-cn),(RULE-SET,site-bilibili),(RULE-SET,site-netease),(RULE-SET,site-baidu),(RULE-SET,site-douban),(RULE-SET,site-tencent),(RULE-SET,site-sina),(RULE-SET,site-zhihu),(RULE-SET,site-xiaohongshu),(RULE-SET,site-douyin),(RULE-SET,ip-cn)))),DIRECT"
   - "AND,((NETWORK,udp),(DST-PORT,443)),REJECT"
   - "DOMAIN,ecomuser.snssdk.com,DIRECT"
@@ -951,6 +951,7 @@
   - "IP-CIDR6,2607:6bc0::/32,Claude,no-resolve"
   - "IP-ASN,399358,Claude,no-resolve"
   - "RULE-SET,service-openai,OpenAI"
+  - "RULE-SET,service-ibkr,金融·代理"
   - "RULE-SET,category-finance-proxy,金融·代理"
   - "RULE-SET,site-paypal,金融·代理"
   - "RULE-SET,site-telegram,影音社交"
