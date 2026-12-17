@@ -97,7 +97,8 @@ IP6-CIDR,2a03:2887:ff33::/48,no-resolve
 IP6-CIDR,2a03:2887:ff37::/48,no-resolve
 IP6-CIDR,2a03:2887:ff38::/46,no-resolve
 IP6-CIDR,2a03:2887:ff3e::/47,no-resolve
-IP6-CIDR,2a03:2887:ff40::/46,no-resolve
+IP6-CIDR,2a03:2887:ff41::/48,no-resolve
+IP6-CIDR,2a03:2887:ff42::/47,no-resolve
 IP6-CIDR,2a03:2887:ff44::/47,no-resolve
 IP6-CIDR,2a03:2887:ff48::/46,no-resolve
 IP6-CIDR,2a03:2887:ff4d::/48,no-resolve
@@ -119,5 +120,6 @@ IP6-CIDR,2c0f:ef78:3::/48,no-resolve
 IP6-CIDR,2c0f:ef78:5::/48,no-resolve
 IP6-CIDR,2c0f:ef78:9::/48,no-resolve
 IP6-CIDR,2c0f:ef78:c::/47,no-resolve
+IP6-CIDR,2c0f:ef78:e::/48,no-resolve
 IP6-CIDR,2c0f:ef78:10::/47,no-resolve
 IP6-CIDR,2c0f:ef78:12::/48,no-resolve
