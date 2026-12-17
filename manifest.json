@@ -651,7 +651,7 @@
         }
       ],
       "config_path": "config/Mihomo/Proxy-Routing.yaml",
-      "config_sha256": "488238ca3299614d53dee931fe1d06f8f425bec6df1e7ca303ca5f0a6b4a44bb"
+      "config_sha256": "8adc890fb1b1c75adefe20226054dc31770f30c9d6651ae014e56d1a18ef56ca"
     },
     "config/Shadowrocket": {
       "rules": 161118,
@@ -3258,7 +3258,7 @@
         }
       ],
       "config_path": "config/Shadowrocket/Proxy-Routing.conf",
-      "config_sha256": "1948c52ed54e1f11ef11166a8c1cb735804dc0218d4ff11f6c51923305c1e39a"
+      "config_sha256": "b8cee785ab5424331ab3de0203272f1adb7b718706f4675089c0a8a35bf0424b"
     }
   },
   "service_rules": {
