@@ -913,6 +913,7 @@ applemusicfestival.com
 musickit.net
 wwwapplemusic.com
 music.apple.com
+full:amp-api-edge.media.apple.com @cn
 full:amp-api-edge.music.apple.com @cn
 full:amp-api.music.apple.com @cn
 full:js-cdn.music.apple.com @cn
@@ -1688,6 +1689,7 @@ full:play-edge.itunes.apple.com @cn
 full:play.itunes.apple.com @cn
 full:podcasts.itunes.apple.com @cn
 full:radio.itunes.apple.com @cn
+full:sandbox.itunes.apple.com @cn
 full:se-edge.itunes.apple.com @cn
 full:se2.itunes.apple.com @cn
 full:search.itunes.apple.com @cn
