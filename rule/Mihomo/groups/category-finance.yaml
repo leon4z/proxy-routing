@@ -1,5 +1,4 @@
 "payload":
-  - "DOMAIN-SUFFIX,firstrade.com"
   - "DOMAIN-SUFFIX,fxcorporate.com"
   - "DOMAIN-SUFFIX,jivara.global"
   - "DOMAIN-SUFFIX,agri-bank.com"
@@ -671,3 +670,4 @@
   - "DOMAIN-SUFFIX,bbae.com"
   - "DOMAIN-SUFFIX,tradingview.com"
   - "DOMAIN-SUFFIX,mql5.com"
+  - "DOMAIN-SUFFIX,firstrade.com"

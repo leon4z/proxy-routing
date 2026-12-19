@@ -443,6 +443,7 @@
 | [services/finish](services/finish) | 41 | [YAML](../rule/Mihomo/services/finish.yaml) | [LIST](../rule/Shadowrocket/services/finish.list) |
 | [services/firebase](services/firebase) | 23 | [YAML](../rule/Mihomo/services/firebase.yaml) | [LIST](../rule/Shadowrocket/services/firebase.list) |
 | [services/firefox](services/firefox) | 8 | [YAML](../rule/Mihomo/services/firefox.yaml) | [LIST](../rule/Shadowrocket/services/firefox.list) |
+| [services/firstrade](services/firstrade) | 1 | [YAML](../rule/Mihomo/services/firstrade.yaml) | [LIST](../rule/Shadowrocket/services/firstrade.list) |
 | [services/flatpak](services/flatpak) | 2 | [YAML](../rule/Mihomo/services/flatpak.yaml) | [LIST](../rule/Shadowrocket/services/flatpak.list) |
 | [services/flibusta](services/flibusta) | 2 | [YAML](../rule/Mihomo/services/flibusta.yaml) | [LIST](../rule/Shadowrocket/services/flibusta.list) |
 | [services/flickr](services/flickr) | 5 | [YAML](../rule/Mihomo/services/flickr.yaml) | [LIST](../rule/Shadowrocket/services/flickr.list) |
@@ -1570,7 +1571,7 @@
 | [groups/category-wiki-cn](groups/category-wiki-cn) | 15 | [YAML](../rule/Mihomo/groups/category-wiki-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-wiki-cn.list) |
 | [groups/cn](groups/cn) | 8693 | [YAML](../rule/Mihomo/groups/cn.yaml) | 域名正则待适配 |
 | [groups/connectivity-check](groups/connectivity-check) | 28 | [YAML](../rule/Mihomo/groups/connectivity-check.yaml) | [LIST](../rule/Shadowrocket/groups/connectivity-check.list) |
-| [groups/finance-proxy](groups/finance-proxy) | 66 | [YAML](../rule/Mihomo/groups/finance-proxy.yaml) | [LIST](../rule/Shadowrocket/groups/finance-proxy.list) |
+| [groups/finance-proxy](groups/finance-proxy) | 67 | [YAML](../rule/Mihomo/groups/finance-proxy.yaml) | [LIST](../rule/Shadowrocket/groups/finance-proxy.list) |
 | [groups/geolocation-!cn](groups/geolocation-!cn) | 26120 | [YAML](../rule/Mihomo/groups/geolocation-!cn.yaml) | 域名正则待适配 |
 | [groups/geolocation-cn](groups/geolocation-cn) | 8662 | [YAML](../rule/Mihomo/groups/geolocation-cn.yaml) | 域名正则待适配 |
 | [groups/google-registry-tld](groups/google-registry-tld) | 20 | [YAML](../rule/Mihomo/groups/google-registry-tld.yaml) | [LIST](../rule/Shadowrocket/groups/google-registry-tld.list) |

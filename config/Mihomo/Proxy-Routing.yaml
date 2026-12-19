@@ -851,6 +851,14 @@
     "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/longbridge.yaml"
     "interval": 86400
     "proxy": "DIRECT"
+  "service-firstrade":
+    "type": "http"
+    "behavior": "classical"
+    "format": "yaml"
+    "path": "./rules/service-firstrade.yaml"
+    "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/firstrade.yaml"
+    "interval": 86400
+    "proxy": "DIRECT"
   "service-schwab":
     "type": "http"
     "behavior": "classical"
@@ -977,7 +985,7 @@
   - "RULE-SET,site-nintendo,DIRECT"
   - "RULE-SET,site-epicgames,DIRECT"
   - "RULE-SET,site-steam@cn,DIRECT"
-  - "RULE-SET,site-steam,DIRECT"
+  - "RULE-SET,site-steam,默认代理"
   - "RULE-SET,site-category-games,DIRECT"
   - "RULE-SET,site-github,默认代理"
   - "RULE-SET,site-microsoft,DIRECT"

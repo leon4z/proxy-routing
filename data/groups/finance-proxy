@@ -7,5 +7,6 @@ include:services/ayabank
 include:services/sevnb
 include:services/uralfd
 include:services/hsbc-hk
+include:services/firstrade
 include:services/schwab
 include:services/ibkr

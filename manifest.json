@@ -28,7 +28,7 @@
   },
   "outputs": {
     "config/Mihomo": {
-      "rules": 159720,
+      "rules": 159722,
       "groups": 19,
       "inventory_bound": false,
       "regex": 174,
@@ -85,9 +85,9 @@
           "id": "category-finance-proxy",
           "path": "rule/Mihomo/groups/finance-proxy.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/groups/finance-proxy.yaml",
-          "sha256": "f2c3b4329fd9a70a752c73083c548ac1726645305c3f9c6c71e9c928dd53af3e",
+          "sha256": "87a2436d1f87b20c050855254ae5c37de3575db5c5859ede360ab68eb45915d6",
           "behavior": "classical",
-          "rules": 66
+          "rules": 67
         },
         {
           "id": "site-paypal",
@@ -125,7 +125,7 @@
           "id": "category-finance",
           "path": "rule/Mihomo/variants/category-finance.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/category-finance.yaml",
-          "sha256": "72676a7b2a7649c58f77d386ab8c8ff319d9d734d7f8dfdb7297154f97f23d9d",
+          "sha256": "1f66535d4593948e517938c53693fd4c3521d9425ccdc6e666a964bd7fbcc47c",
           "behavior": "classical",
           "rules": 669
         },
@@ -602,6 +602,14 @@
           "rules": 12
         },
         {
+          "id": "service-firstrade",
+          "path": "rule/Mihomo/services/firstrade.yaml",
+          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/firstrade.yaml",
+          "sha256": "589d137004f0611fc0e53232fbdbde20606bc0ece37a657266de13aadfb5103d",
+          "behavior": "classical",
+          "rules": 1
+        },
+        {
           "id": "service-schwab",
           "path": "rule/Mihomo/services/schwab.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/schwab.yaml",
@@ -651,10 +659,10 @@
         }
       ],
       "config_path": "config/Mihomo/Proxy-Routing.yaml",
-      "config_sha256": "8adc890fb1b1c75adefe20226054dc31770f30c9d6651ae014e56d1a18ef56ca"
+      "config_sha256": "1527b97d830c2b3a398d241f729dd2a8312e49925d344087c86a22901a53c9e4"
     },
     "config/Shadowrocket": {
-      "rules": 160646,
+      "rules": 160648,
       "config_rules": 89,
       "groups": 24,
       "remote_rule_sets": [
@@ -710,9 +718,9 @@
           "id": "category-finance-proxy",
           "path": "rule/Shadowrocket/groups/finance-proxy.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/groups/finance-proxy.list",
-          "sha256": "2e1b500622df1d94251bd0c0491cda6b321e35a44069cf4edb4ea34bbd54c915",
+          "sha256": "c5b1f6014683dbc4ea9d6945ef7ee7eb49c54f3b7b8088e045c223b71cf929c4",
           "policy": "金融·代理",
-          "rules": 66
+          "rules": 67
         },
         {
           "id": "site-paypal",
@@ -750,7 +758,7 @@
           "id": "category-finance",
           "path": "rule/Shadowrocket/variants/category-finance.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/category-finance.list",
-          "sha256": "d5be12602629057ce92770addf63fcf7bc500e7f10fb394e54d7d419b10ec3f7",
+          "sha256": "902fbb9247eb1ab1d0048f22f39f7a151a42bc206d8b219865f8226e0ac5d148",
           "policy": "优先直连",
           "rules": 669
         },
@@ -935,7 +943,7 @@
           "path": "rule/Shadowrocket/variants/site-steam.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-steam.list",
           "sha256": "959e3e3fd3f779d90a2a787845898fc4a66b9be5842d6f7c528a9b415e6e9766",
-          "policy": "DIRECT",
+          "policy": "默认代理",
           "rules": 61
         },
         {
@@ -1225,6 +1233,14 @@
           "sha256": "7b67fb7bf12d4112c6acb6b358fcd69cdc179966fe2b40542e1b527e09fdb090",
           "policy": "默认代理",
           "rules": 12
+        },
+        {
+          "id": "service-firstrade",
+          "path": "rule/Shadowrocket/services/firstrade.list",
+          "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/services/firstrade.list",
+          "sha256": "e41b8d2a842230ed38f10197eed1ff899bf0608c8d9e1fe68db5f28fb13510df",
+          "policy": "默认代理",
+          "rules": 1
         },
         {
           "id": "service-schwab",
@@ -3258,7 +3274,7 @@
         }
       ],
       "config_path": "config/Shadowrocket/Proxy-Routing.conf",
-      "config_sha256": "b8cee785ab5424331ab3de0203272f1adb7b718706f4675089c0a8a35bf0424b"
+      "config_sha256": "89b90441260fe6221c9b2796d6d9ad32a1ee0fc137038aae1c7fd96237359548"
     }
   },
   "service_rules": {
@@ -3743,6 +3759,19 @@
         "library_key": "services/longbridge",
         "rules": 12
       },
+      "service-firstrade": {
+        "upstream": "category-finance",
+        "select": [
+          {
+            "type": "DOMAIN-SUFFIX",
+            "value": "firstrade.com",
+            "reason": "Route Firstrade through the finance proxy while retaining its finance membership.",
+            "source": "Pinned V2Fly category-finance direct entry; routing decision 2026-12-19"
+          }
+        ],
+        "library_key": "services/firstrade",
+        "rules": 1
+      },
       "service-schwab": {
         "upstream": "schwab",
         "library_key": "services/schwab",
@@ -3848,11 +3877,12 @@
           "service-sevnb",
           "service-uralfd",
           "service-hsbc-hk",
+          "service-firstrade",
           "service-schwab",
           "service-ibkr"
         ],
         "library_key": "groups/finance-proxy",
-        "rules": 66
+        "rules": 67
       }
     },
     "upstream_lists": {
@@ -12436,6 +12466,22 @@
             "sha256": "c5ff9063f040645bbd187172f3fdf7762c69dc3c3c4d4a57f6bbab3b1399ef85"
           },
           "upstream": "firefox"
+        },
+        "firstrade": {
+          "data_path": "data/services/firstrade",
+          "data_sha256": "3a6fbe75a7a17fedff20f185f0c894de8511bf300916c3b9098d5c86c7846d98",
+          "data_entries": 1,
+          "rules": 1,
+          "mihomo": {
+            "path": "rule/Mihomo/services/firstrade.yaml",
+            "sha256": "589d137004f0611fc0e53232fbdbde20606bc0ece37a657266de13aadfb5103d"
+          },
+          "shadowrocket": {
+            "status": "available",
+            "path": "rule/Shadowrocket/services/firstrade.list",
+            "sha256": "e41b8d2a842230ed38f10197eed1ff899bf0608c8d9e1fe68db5f28fb13510df"
+          },
+          "project": "service-firstrade"
         },
         "flatpak": {
           "data_path": "data/services/flatpak",
@@ -29350,17 +29396,17 @@
         },
         "category-finance": {
           "data_path": "data/groups/category-finance",
-          "data_sha256": "623aba28da6f754553a379e4b86dc8b19f661c8bb4c4e308da5309c07a1a2520",
+          "data_sha256": "6463471637e959ffdf9e80f1d43f506db883ed30084d6abcdab20f123b4433e2",
           "data_entries": 672,
           "rules": 672,
           "mihomo": {
             "path": "rule/Mihomo/groups/category-finance.yaml",
-            "sha256": "bd5ce369f880c442360633cdfbfb56f845145d3ec09a9a1481b64b5a7914e9ae"
+            "sha256": "f56bd2f0bf32f6736d5519977a083f629b2c489ea982bbad41b066a58a236392"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/category-finance.list",
-            "sha256": "491c036fa838998113451429a9b422a11870bc3f81ed00073c7c474668711145"
+            "sha256": "efa329c3e0f75860625fbf2746913ce90796dd40ed66ab3dce3bb981fe158425"
           },
           "upstream": "category-finance",
           "project": "category-finance"
@@ -30711,17 +30757,17 @@
         },
         "finance-proxy": {
           "data_path": "data/groups/finance-proxy",
-          "data_sha256": "0cb580b7c75261ea316a64f83fe1fbdda7ca3131354f19b4e10f9d1484656d0b",
-          "data_entries": 66,
-          "rules": 66,
+          "data_sha256": "6a0b6d0da2f4b9d8dbb9af285fb436f718198ee5808344600d3d504b7e666402",
+          "data_entries": 67,
+          "rules": 67,
           "mihomo": {
             "path": "rule/Mihomo/groups/finance-proxy.yaml",
-            "sha256": "f2c3b4329fd9a70a752c73083c548ac1726645305c3f9c6c71e9c928dd53af3e"
+            "sha256": "87a2436d1f87b20c050855254ae5c37de3575db5c5859ede360ab68eb45915d6"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/finance-proxy.list",
-            "sha256": "2e1b500622df1d94251bd0c0491cda6b321e35a44069cf4edb4ea34bbd54c915"
+            "sha256": "c5b1f6014683dbc4ea9d6945ef7ee7eb49c54f3b7b8088e045c223b71cf929c4"
           },
           "project": "category-finance-proxy"
         },
@@ -30732,7 +30778,7 @@
           "rules": 26116,
           "mihomo": {
             "path": "rule/Mihomo/groups/geolocation-!cn.yaml",
-            "sha256": "11a621726db633cd94dd5032eb46ba2674f987260caa4128220d7a4aa7fb7738"
+            "sha256": "5dd018e49a7581e8f7ca9af159e13a41eb2c3cb0fe268b1fc896dabf68d030f0"
           },
           "shadowrocket": {
             "status": "unavailable",
@@ -31117,7 +31163,7 @@
     },
     "index": {
       "path": "data/README.md",
-      "sha256": "be92afe4f7477fe79b8cb07f1be127ac7bae6de63778d944d834a589d83737e6"
+      "sha256": "99f6760bcf1fc89836f3892a69564da0ffd1afb7ec48b213971fecbe05865a7c"
     }
   }
 }

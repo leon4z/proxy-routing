@@ -17,7 +17,7 @@ include:services/wise
 include:services/bbae
 include:services/tradingview
 include:services/mql5
+include:services/firstrade
 
-firstrade.com
 fxcorporate.com
 jivara.global
