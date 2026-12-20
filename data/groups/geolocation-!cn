@@ -21,10 +21,6 @@ include:services/bridgestone
 include:services/tesla
 include:services/volvo
 include:groups/category-finance
-include:services/mastercard
-include:services/paypal
-include:services/softbank
-include:services/visa
 include:groups/category-cdn-!cn
 include:services/awempire
 include:services/scaleflex
@@ -170,7 +166,6 @@ include:services/trello
 include:services/tumblr
 include:services/tutanota
 include:services/twilio
-include:services/vercel
 include:services/zendesk
 include:services/zeplin
 include:services/zoho
@@ -212,7 +207,6 @@ fullstory.com
 scorecardresearch.com
 bunka.go.jp
 uxthemes.com
-app-pay.jp
 ankiuser.net
 ankiweb.net
 chemequations.com

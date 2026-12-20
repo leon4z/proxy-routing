@@ -13,6 +13,7 @@ include:services/ebuyer
 include:services/eneba
 include:services/farfetch
 include:services/ggsel
+include:services/goqsystem
 include:services/gucci
 include:services/hm
 include:services/homedepot

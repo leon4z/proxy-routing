@@ -9,15 +9,20 @@ include:services/ibkr
 include:services/ifast
 include:services/itiger
 include:services/longbridge
+include:services/mastercard
 include:services/n26
+include:services/paypal
 include:services/schwab
+include:services/softbank
 include:services/standardchartered
 include:services/stripe
+include:services/visa
 include:services/wise
 include:services/bbae
 include:services/tradingview
 include:services/mql5
 include:services/firstrade
 
+app-pay.jp
 fxcorporate.com
 jivara.global

@@ -61,6 +61,7 @@ include:services/thelinuxfoundation
 include:services/tilda
 include:services/unity
 include:services/v8
+include:services/vercel
 include:services/webflow
 include:services/wix
 include:services/wordpress
@@ -156,6 +157,7 @@ rockylinux.org
 rpmfusion.org
 scientificlinux.org
 scoop.sh
+shadcn.com
 shellcheck.net
 shields.io
 sqlite.org
