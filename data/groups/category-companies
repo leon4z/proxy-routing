@@ -63,6 +63,7 @@ include:services/microsoft
 include:services/mikrotik
 include:services/mindbox
 include:services/mindgeek
+include:services/mrbeast
 include:services/motorola
 include:services/mozilla
 include:services/msi
