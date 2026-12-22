@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "audience": "public",
-  "source_commit": "35c897fd08a7e79cdc5b75a8a7a8057baa52284f",
-  "sources_sha256": "65b91648f5f734743d3c2b65cdee5e50cb68b4261b08f219017d715a456a2092",
+  "source_commit": "72a5474a02fc0877e3471fb9fe37c6c9ddc012cd",
+  "sources_sha256": "e2708e74afd8e4adc5debc8fc8a16c2afaa9f61c4324c9027b70edd38782ecde",
   "coverage": {
     "claude.com": "Claude",
     "api.claude.com": "Claude",
@@ -28,7 +28,7 @@
   },
   "outputs": {
     "config/Mihomo": {
-      "rules": 160415,
+      "rules": 160416,
       "groups": 19,
       "inventory_bound": false,
       "regex": 174,
@@ -37,7 +37,7 @@
           "id": "site-category-ads-all",
           "path": "rule/Mihomo/variants/site-category-ads-all.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-category-ads-all.yaml",
-          "sha256": "ae4e86e731ceb2d14360e96f1e3f0baaac1eda7ce02dc038a8132d18ea936b6b",
+          "sha256": "8b414031fa938e39a9505f53100caba27651bd70db02e547ed94dc62cca80289",
           "behavior": "classical",
           "rules": 917
         },
@@ -117,7 +117,7 @@
           "id": "site-apple",
           "path": "rule/Mihomo/variants/site-apple.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-apple.yaml",
-          "sha256": "188adb8d7107d7f1ea70ebfc8d2f487e8f22e6a0296272c431afe135444ef278",
+          "sha256": "29a6bc881fb7569e7c410f05896333523c1fe8190c6c92446e11eb69fb44ae52",
           "behavior": "classical",
           "rules": 1675
         },
@@ -165,7 +165,7 @@
           "id": "site-category-ai-!cn",
           "path": "rule/Mihomo/variants/site-category-ai-!cn.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-category-ai-!cn.yaml",
-          "sha256": "0ad2186ab1baddc5aee74eb6b31b4249537d834dee6a127f9046314c67d09ac8",
+          "sha256": "f318e36a74b469ff89c8bddb38e06bd94a429635e6fd261930953b5ccbeeecea",
           "behavior": "classical",
           "rules": 251
         },
@@ -269,7 +269,7 @@
           "id": "site-amazon",
           "path": "rule/Mihomo/variants/site-amazon.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-amazon.yaml",
-          "sha256": "363e1dfe155f990129ab7d2e2489c845c543b00ea70eee9e683868fd376751fc",
+          "sha256": "74b038bc5e5e3080f7f4dff1cb50b650691616e9d32ab70144c4a4191fd62d48",
           "behavior": "classical",
           "rules": 250
         },
@@ -317,7 +317,7 @@
           "id": "site-category-games",
           "path": "rule/Mihomo/variants/site-category-games.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-category-games.yaml",
-          "sha256": "6733593767515360643dacaabf077a85debd3d8869ac15620c08d093e662994d",
+          "sha256": "ca9cfdc36d9e96b08c27bd758a4cb174a03b3e862580b846d7f895b41f39cf98",
           "behavior": "classical",
           "rules": 1107
         },
@@ -325,7 +325,7 @@
           "id": "site-github",
           "path": "rule/Mihomo/variants/site-github.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-github.yaml",
-          "sha256": "8ac6342b9bb0a3bc3f0969334a428896f6f8f390f321ee40060e0cd4425686a9",
+          "sha256": "48108d261734f4b2c21db26f16d080cc727b5b7d2f1af3c1320f6f72fefebf31",
           "behavior": "classical",
           "rules": 66
         },
@@ -333,7 +333,7 @@
           "id": "site-microsoft",
           "path": "rule/Mihomo/variants/site-microsoft.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-microsoft.yaml",
-          "sha256": "30a0434fa18dcb231f9ae3496d6d43b4e173060a1a07028cd9a41aced4c0a9fc",
+          "sha256": "fd56f965d33981ea1cf0b3872c313c1fad1f86836c7ecbd160a01c6c047cae33",
           "behavior": "classical",
           "rules": 763
         },
@@ -341,7 +341,7 @@
           "id": "site-google",
           "path": "rule/Mihomo/variants/site-google.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-google.yaml",
-          "sha256": "1d499e2fa5b64a9cadfc703c2e1e6355d3bbcef142f0d9b6f95550dfcfe3b385",
+          "sha256": "dbf63bb1e2fcaba91573c5e1d3b11b2683396d41a5fc2185a68c322a4cbe1429",
           "behavior": "classical",
           "rules": 1090
         },
@@ -381,7 +381,7 @@
           "id": "site-tencent",
           "path": "rule/Mihomo/variants/site-tencent.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-tencent.yaml",
-          "sha256": "621c294e08b85929ab0b113cb597d54123ce5d36d8e8842bfe923cbbfc6491bb",
+          "sha256": "78df49f64207b89059419902de7a69e72a855effd1ab8374bfc33cfa23d94c99",
           "behavior": "classical",
           "rules": 689
         },
@@ -637,9 +637,9 @@
           "id": "site-geolocation-!cn",
           "path": "rule/Mihomo/variants/site-geolocation-!cn.yaml",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/variants/site-geolocation-!cn.yaml",
-          "sha256": "08557a82be61fc2ebe99ba3e91daac662779cbe88a093241136d8c6a6c289636",
+          "sha256": "35ec20ab0f074689ac1d2f0e7eeaa5ad128d49ba6a9397fa95658ff13262f9c3",
           "behavior": "classical",
-          "rules": 27005
+          "rules": 27006
         },
         {
           "id": "dns-site-cn",
@@ -662,7 +662,7 @@
       "config_sha256": "1527b97d830c2b3a398d241f729dd2a8312e49925d344087c86a22901a53c9e4"
     },
     "config/Shadowrocket": {
-      "rules": 161341,
+      "rules": 161342,
       "config_rules": 89,
       "groups": 24,
       "remote_rule_sets": [
@@ -670,7 +670,7 @@
           "id": "site-category-ads-all",
           "path": "rule/Shadowrocket/variants/site-category-ads-all.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-category-ads-all.list",
-          "sha256": "4d3518c17b2c497a3a8de9e5940d4708d289cb11352d7c6f851a1dcc68ebb82e",
+          "sha256": "728017fe66e0637ecca93dd769e818c9b9f917427f44a9b839bed8195814fb5e",
           "policy": "REJECT",
           "rules": 918
         },
@@ -750,7 +750,7 @@
           "id": "site-apple",
           "path": "rule/Shadowrocket/variants/site-apple.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-apple.list",
-          "sha256": "8d564ec364d48afce4a80f93193de1057cff422bc1be3409b0487aed9a49ee7f",
+          "sha256": "603f9739b9431cc85abec6b62362563d2beeec07be715b324e2f70584932a018",
           "policy": "Apple",
           "rules": 1675
         },
@@ -798,7 +798,7 @@
           "id": "site-category-ai-!cn",
           "path": "rule/Shadowrocket/variants/site-category-ai-!cn.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-category-ai-!cn.list",
-          "sha256": "8d5d9af6c57d355000709196fae20a094415cfc615cd73157b00e33941cfc6da",
+          "sha256": "9575a7d7682aba726fc3aa90154520ba43bfa6ef79e1c4bb80cc974f03978949",
           "policy": "AI",
           "rules": 251
         },
@@ -902,7 +902,7 @@
           "id": "site-amazon",
           "path": "rule/Shadowrocket/variants/site-amazon.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-amazon.list",
-          "sha256": "a25d7132d9353007462a113c7e861ab115c07f3ab411b4a9be606e1d6662b678",
+          "sha256": "4fd0f05d6a23a367ee83f0ede78818133fda8703abb422054977fd4717856584",
           "policy": "DIRECT",
           "rules": 1197
         },
@@ -950,7 +950,7 @@
           "id": "site-category-games",
           "path": "rule/Shadowrocket/variants/site-category-games.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-category-games.list",
-          "sha256": "7df3e68edd741cadf0dd31e23b7434a8b6ad1c72a46a1ea21b5312f2d5372401",
+          "sha256": "cf134f18be67fe188fa2ff7141a8e94ebc0fef2dabd0fdbbfc31d60ab6cfaa5f",
           "policy": "DIRECT",
           "rules": 1134
         },
@@ -958,7 +958,7 @@
           "id": "site-github",
           "path": "rule/Shadowrocket/variants/site-github.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-github.list",
-          "sha256": "6d492b515f984c65de2e404e2378d25b0fb7b1a13e655dbb540422102c71fe4d",
+          "sha256": "09c796e4964dcdd6e6fbec2cbd33c50de7467f412e55a5db69027776d66ddc2b",
           "policy": "默认代理",
           "rules": 66
         },
@@ -966,7 +966,7 @@
           "id": "site-microsoft",
           "path": "rule/Shadowrocket/variants/site-microsoft.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-microsoft.list",
-          "sha256": "55fa2cae4d8b9c6b80fbc0e47f95a67210972612049a11698e44e67f2771bcd7",
+          "sha256": "3d923106f86c03195fe236abdd22a79516ec1d9e09048f7f0ec011c2e539a54a",
           "policy": "DIRECT",
           "rules": 763
         },
@@ -974,7 +974,7 @@
           "id": "site-google",
           "path": "rule/Shadowrocket/variants/site-google.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-google.list",
-          "sha256": "56eb39624f17cb7296334d9b1e6563fbdac6ff921938404c4c3189949c8bf51d",
+          "sha256": "a66831473c9ded087851fc0b9c6adacac9ccb71eca308330c19b6b4b86e79d63",
           "policy": "Google",
           "rules": 1088
         },
@@ -1014,7 +1014,7 @@
           "id": "site-tencent",
           "path": "rule/Shadowrocket/variants/site-tencent.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-tencent.list",
-          "sha256": "b67d033e9c26e0e3182d113f8b02ec646214b6e6eb23676ed0caa39aee3041ff",
+          "sha256": "9076aa7e2e9b53864d5f725f9bd5a3f0a76aace9f068387b33eb41d265b80139",
           "policy": "DIRECT",
           "rules": 689
         },
@@ -1270,9 +1270,9 @@
           "id": "site-geolocation-!cn",
           "path": "rule/Shadowrocket/variants/site-geolocation-!cn.list",
           "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Shadowrocket/variants/site-geolocation-!cn.list",
-          "sha256": "14255ebf37a670a8a4c3b009e22fe266cc64de4ba27578a5577c37899daa6083",
+          "sha256": "c22f39aed2b2bfa1acecc66afd478ebbb12ca0999d54507b371dfef0c081717d",
           "policy": "兜底",
-          "rules": 26854
+          "rules": 26855
         }
       ],
       "adaptations": [
@@ -3280,9 +3280,9 @@
   "service_rules": {
     "v2fly": {
       "repository": "v2fly/domain-list-community",
-      "release": "20261220104844",
-      "commit": "091604b5a3d20aa5793bbb8fc92033f9c9f59208",
-      "sha256": "c642ceeadeab70637a3e6f76b5c3d2ad4ff295e9c9fd6ca4b08f97b0ae4e637b"
+      "release": "20261221094014",
+      "commit": "e94a158378ed32c15e3870bdee757fbfb4f4a62b",
+      "sha256": "94c6cb23a7e02a3c5fbefc076d4175afcdc67f5ac97c060caea74b33cece898c"
     },
     "routing_excluded_upstream_attributes": [
       "ads"
@@ -29370,11 +29370,11 @@
         "category-entertainment": {
           "data_path": "data/groups/category-entertainment",
           "data_sha256": "a36e40497e89fac12bec30f0d3b5ee8f9a173cd7ca3e5b0f87e75622fee42bde",
-          "data_entries": 2210,
-          "rules": 2208,
+          "data_entries": 2211,
+          "rules": 2209,
           "mihomo": {
             "path": "rule/Mihomo/groups/category-entertainment.yaml",
-            "sha256": "fbb942b3e2cea4d45020e366c4b14745c89f4e4e12441677bdf97141cf30e477"
+            "sha256": "2f6c704159a5c8ac8a36a4f7655e5dfa204331531b15aa268c31843d15a71054"
           },
           "shadowrocket": {
             "status": "unavailable",
@@ -29414,17 +29414,17 @@
         },
         "category-entertainment-ru": {
           "data_path": "data/groups/category-entertainment-ru",
-          "data_sha256": "0e0c5ee10aa12faa17a49c84be2cd62ad72472d0646a81b4d8902037803c7509",
-          "data_entries": 35,
-          "rules": 35,
+          "data_sha256": "48e7c89a598ac2991da243fbf073902269f3a8065e6d299665164db9880f2969",
+          "data_entries": 36,
+          "rules": 36,
           "mihomo": {
             "path": "rule/Mihomo/groups/category-entertainment-ru.yaml",
-            "sha256": "b4357a602536d9d71f4686c749f989f27395fc038c96aa1f5f3dd3b014d7518e"
+            "sha256": "4d021339e0e21025ebcd3c8c13b751e7b3a77cf53b177514083aac820aa49608"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/category-entertainment-ru.list",
-            "sha256": "6194bf957dc9cb32f825480f942a19b3fd177a8ceaf5c859da979f3184c90104"
+            "sha256": "8bc59cd60f7c47bc65638f557993f9aade077d4e7ab05966b00cbb6b24e4faaa"
           },
           "upstream": "category-entertainment-ru"
         },
@@ -30354,16 +30354,16 @@
         "category-ru": {
           "data_path": "data/groups/category-ru",
           "data_sha256": "37ba240e7c031217a369f55d34c5b44aac33929a1b9997f99414e17b0525823b",
-          "data_entries": 2473,
-          "rules": 2473,
+          "data_entries": 2474,
+          "rules": 2474,
           "mihomo": {
             "path": "rule/Mihomo/groups/category-ru.yaml",
-            "sha256": "515c8f78ac4f4af3cae9f1c61e0356becd36128e94ccde426b6958c6e170d5f4"
+            "sha256": "4ab8cfd4b212acd9fff8d22549690de47641cbbc1884841addb9cad4d38be6a0"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/groups/category-ru.list",
-            "sha256": "afd163a008b097e1d54837c7662b8c2367690179e30b0754e92f09372c5c6c7f"
+            "sha256": "576c99e7bd8ba9a9fdc5c94cd1e99b282bc4cc52504640d57a61c5845ad240d0"
           },
           "upstream": "category-ru"
         },
@@ -30808,11 +30808,11 @@
         "geolocation-!cn": {
           "data_path": "data/groups/geolocation-!cn",
           "data_sha256": "b0d62d7aa6e9e41d3f60c24005e76fb21eb99a5a2369d34b318ce79525be6345",
-          "data_entries": 26166,
-          "rules": 26162,
+          "data_entries": 26167,
+          "rules": 26163,
           "mihomo": {
             "path": "rule/Mihomo/groups/geolocation-!cn.yaml",
-            "sha256": "9c2e8bf304cf4305e5072bddc97967670cfddd2882b2c2fee210fd2ad64109e1"
+            "sha256": "9653da4fe62ef21df3f7a5d5beefd7c239e45793c88f57e8b5323119ab31209f"
           },
           "shadowrocket": {
             "status": "unavailable",
@@ -31197,7 +31197,7 @@
     },
     "index": {
       "path": "data/README.md",
-      "sha256": "1215cd950024480bdde9719137bf38f8a0bbb2888b47e0e9d32e75ec0c85f0f4"
+      "sha256": "7d0774a1252871c166696e849cf75b70feeac387c3d6e14bbc51f5352ff1cbcd"
     }
   }
 }
