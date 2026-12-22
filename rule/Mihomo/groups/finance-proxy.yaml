@@ -34,6 +34,7 @@
   - "DOMAIN,hsbc.edge.sdk.awswaf.com"
   - "DOMAIN,c-hsbc.lytics.io"
   - "DOMAIN-SUFFIX,firstrade.com"
+  - "DOMAIN-SUFFIX,firstrade.net"
   - "DOMAIN-SUFFIX,aboutschwab.com"
   - "DOMAIN-SUFFIX,schwab.co.uk"
   - "DOMAIN-SUFFIX,schwab.com"

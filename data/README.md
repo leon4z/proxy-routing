@@ -443,7 +443,7 @@
 | [services/finish](services/finish) | 41 | [YAML](../rule/Mihomo/services/finish.yaml) | [LIST](../rule/Shadowrocket/services/finish.list) |
 | [services/firebase](services/firebase) | 23 | [YAML](../rule/Mihomo/services/firebase.yaml) | [LIST](../rule/Shadowrocket/services/firebase.list) |
 | [services/firefox](services/firefox) | 8 | [YAML](../rule/Mihomo/services/firefox.yaml) | [LIST](../rule/Shadowrocket/services/firefox.list) |
-| [services/firstrade](services/firstrade) | 1 | [YAML](../rule/Mihomo/services/firstrade.yaml) | [LIST](../rule/Shadowrocket/services/firstrade.list) |
+| [services/firstrade](services/firstrade) | 2 | [YAML](../rule/Mihomo/services/firstrade.yaml) | [LIST](../rule/Shadowrocket/services/firstrade.list) |
 | [services/flatpak](services/flatpak) | 2 | [YAML](../rule/Mihomo/services/flatpak.yaml) | [LIST](../rule/Shadowrocket/services/flatpak.list) |
 | [services/flibusta](services/flibusta) | 2 | [YAML](../rule/Mihomo/services/flibusta.yaml) | [LIST](../rule/Shadowrocket/services/flibusta.list) |
 | [services/flickr](services/flickr) | 5 | [YAML](../rule/Mihomo/services/flickr.yaml) | [LIST](../rule/Shadowrocket/services/flickr.list) |
@@ -1498,7 +1498,7 @@
 | [groups/category-entertainment](groups/category-entertainment) | 2211 | [YAML](../rule/Mihomo/groups/category-entertainment.yaml) | 域名正则待适配 |
 | [groups/category-entertainment-cn](groups/category-entertainment-cn) | 969 | [YAML](../rule/Mihomo/groups/category-entertainment-cn.yaml) | 域名正则待适配 |
 | [groups/category-entertainment-ru](groups/category-entertainment-ru) | 36 | [YAML](../rule/Mihomo/groups/category-entertainment-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-entertainment-ru.list) |
-| [groups/category-finance](groups/category-finance) | 1282 | [YAML](../rule/Mihomo/groups/category-finance.yaml) | [LIST](../rule/Shadowrocket/groups/category-finance.list) |
+| [groups/category-finance](groups/category-finance) | 1283 | [YAML](../rule/Mihomo/groups/category-finance.yaml) | [LIST](../rule/Shadowrocket/groups/category-finance.list) |
 | [groups/category-flight-simulator](groups/category-flight-simulator) | 81 | [YAML](../rule/Mihomo/groups/category-flight-simulator.yaml) | [LIST](../rule/Shadowrocket/groups/category-flight-simulator.list) |
 | [groups/category-food-cn](groups/category-food-cn) | 66 | [YAML](../rule/Mihomo/groups/category-food-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-food-cn.list) |
 | [groups/category-forums](groups/category-forums) | 114 | [YAML](../rule/Mihomo/groups/category-forums.yaml) | [LIST](../rule/Shadowrocket/groups/category-forums.list) |
@@ -1573,8 +1573,8 @@
 | [groups/category-wiki-cn](groups/category-wiki-cn) | 15 | [YAML](../rule/Mihomo/groups/category-wiki-cn.yaml) | [LIST](../rule/Shadowrocket/groups/category-wiki-cn.list) |
 | [groups/cn](groups/cn) | 8702 | [YAML](../rule/Mihomo/groups/cn.yaml) | 域名正则待适配 |
 | [groups/connectivity-check](groups/connectivity-check) | 28 | [YAML](../rule/Mihomo/groups/connectivity-check.yaml) | [LIST](../rule/Shadowrocket/groups/connectivity-check.list) |
-| [groups/finance-proxy](groups/finance-proxy) | 67 | [YAML](../rule/Mihomo/groups/finance-proxy.yaml) | [LIST](../rule/Shadowrocket/groups/finance-proxy.list) |
-| [groups/geolocation-!cn](groups/geolocation-!cn) | 26167 | [YAML](../rule/Mihomo/groups/geolocation-!cn.yaml) | 域名正则待适配 |
+| [groups/finance-proxy](groups/finance-proxy) | 68 | [YAML](../rule/Mihomo/groups/finance-proxy.yaml) | [LIST](../rule/Shadowrocket/groups/finance-proxy.list) |
+| [groups/geolocation-!cn](groups/geolocation-!cn) | 26168 | [YAML](../rule/Mihomo/groups/geolocation-!cn.yaml) | 域名正则待适配 |
 | [groups/geolocation-cn](groups/geolocation-cn) | 8671 | [YAML](../rule/Mihomo/groups/geolocation-cn.yaml) | 域名正则待适配 |
 | [groups/google-registry-tld](groups/google-registry-tld) | 20 | [YAML](../rule/Mihomo/groups/google-registry-tld.yaml) | [LIST](../rule/Shadowrocket/groups/google-registry-tld.list) |
 | [groups/goproxy](groups/goproxy) | 2 | [YAML](../rule/Mihomo/groups/goproxy.yaml) | [LIST](../rule/Shadowrocket/groups/goproxy.list) |
