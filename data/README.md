@@ -252,7 +252,7 @@
 | [services/ciweimao](services/ciweimao) | 3 | [YAML](../rule/Mihomo/services/ciweimao.yaml) | [LIST](../rule/Shadowrocket/services/ciweimao.list) |
 | [services/ck101](services/ck101) | 3 | [YAML](../rule/Mihomo/services/ck101.yaml) | [LIST](../rule/Shadowrocket/services/ck101.list) |
 | [services/clarivate](services/clarivate) | 5 | [YAML](../rule/Mihomo/services/clarivate.yaml) | [LIST](../rule/Shadowrocket/services/clarivate.list) |
-| [services/claude](services/claude) | 27 | [YAML](../rule/Mihomo/services/claude.yaml) | [LIST](../rule/Shadowrocket/services/claude.list) |
+| [services/claude](services/claude) | 29 | [YAML](../rule/Mihomo/services/claude.yaml) | [LIST](../rule/Shadowrocket/services/claude.list) |
 | [services/clearasil](services/clearasil) | 3 | [YAML](../rule/Mihomo/services/clearasil.yaml) | [LIST](../rule/Shadowrocket/services/clearasil.list) |
 | [services/clearbit](services/clearbit) | 3 | [YAML](../rule/Mihomo/services/clearbit.yaml) | [LIST](../rule/Shadowrocket/services/clearbit.list) |
 | [services/clips4sale](services/clips4sale) | 3 | [YAML](../rule/Mihomo/services/clips4sale.yaml) | [LIST](../rule/Shadowrocket/services/clips4sale.list) |
@@ -1447,7 +1447,7 @@
 | [services/zto-express](services/zto-express) | 13 | [YAML](../rule/Mihomo/services/zto-express.yaml) | [LIST](../rule/Shadowrocket/services/zto-express.list) |
 | [services/zuoyebang](services/zuoyebang) | 5 | [YAML](../rule/Mihomo/services/zuoyebang.yaml) | [LIST](../rule/Shadowrocket/services/zuoyebang.list) |
 | [services/zynga](services/zynga) | 3 | [YAML](../rule/Mihomo/services/zynga.yaml) | [LIST](../rule/Shadowrocket/services/zynga.list) |
-| [groups/ai](groups/ai) | 257 | [YAML](../rule/Mihomo/groups/ai.yaml) | 域名正则待适配 |
+| [groups/ai](groups/ai) | 259 | [YAML](../rule/Mihomo/groups/ai.yaml) | 域名正则待适配 |
 | [groups/anime](groups/anime) | 21 | [YAML](../rule/Mihomo/groups/anime.yaml) | [LIST](../rule/Shadowrocket/groups/anime.list) |
 | [groups/category-acg](groups/category-acg) | 9 | [YAML](../rule/Mihomo/groups/category-acg.yaml) | [LIST](../rule/Shadowrocket/groups/category-acg.list) |
 | [groups/category-ads](groups/category-ads) | 857 | [YAML](../rule/Mihomo/groups/category-ads.yaml) | 域名正则待适配 |

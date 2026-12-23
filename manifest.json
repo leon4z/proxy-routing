@@ -659,11 +659,11 @@
         }
       ],
       "config_path": "config/Mihomo/Proxy-Routing.yaml",
-      "config_sha256": "1527b97d830c2b3a398d241f729dd2a8312e49925d344087c86a22901a53c9e4"
+      "config_sha256": "0fdb3d5736eab89eb50f63a2aeb4c214a68c66979ac2ab5368b5bb19fc6f3b4d"
     },
     "config/Shadowrocket": {
-      "rules": 161345,
-      "config_rules": 89,
+      "rules": 161349,
+      "config_rules": 93,
       "groups": 24,
       "remote_rule_sets": [
         {
@@ -3274,7 +3274,7 @@
         }
       ],
       "config_path": "config/Shadowrocket/Proxy-Routing.conf",
-      "config_sha256": "89b90441260fe6221c9b2796d6d9ad32a1ee0fc137038aae1c7fd96237359548"
+      "config_sha256": "ef2aac0d41bd60925be503484753d5a1b66087295e11f5a53191f77c7bbc3cc0"
     }
   },
   "service_rules": {
@@ -3316,6 +3316,18 @@
             "source": "existing Claude policy (2026-10-19)"
           },
           {
+            "type": "IP-CIDR",
+            "value": "153.61.224.0/22",
+            "reason": "Cover Anthropic official inbound IPv4 range announced via GCP (AS396982) before ip-google.",
+            "source": "Anthropic platform IP addresses docs (2026-12-24)"
+          },
+          {
+            "type": "IP-CIDR",
+            "value": "153.61.208.0/20",
+            "reason": "Cover Anthropic official outbound IPv4 range announced via GCP (AS396982) before ip-google.",
+            "source": "Anthropic platform IP addresses docs (2026-12-24)"
+          },
+          {
             "type": "IP-CIDR6",
             "value": "2607:6bc0::/32",
             "reason": "Preserve known destination IP coverage of the existing Claude service.",
@@ -3329,7 +3341,7 @@
           }
         ],
         "library_key": "services/claude",
-        "rules": 27,
+        "rules": 29,
         "metacubex_comparison": {
           "id": "site-anthropic",
           "added": [
@@ -3348,6 +3360,14 @@
             [
               "IP-ASN",
               "399358"
+            ],
+            [
+              "IP-CIDR",
+              "153.61.208.0/20"
+            ],
+            [
+              "IP-CIDR",
+              "153.61.224.0/22"
             ],
             [
               "IP-CIDR",
@@ -3800,7 +3820,7 @@
         ],
         "upstream": "category-ai-!cn",
         "library_key": "groups/ai",
-        "rules": 251,
+        "rules": 253,
         "metacubex_comparison": {
           "id": "site-category-ai-!cn",
           "added": [
@@ -3819,6 +3839,14 @@
             [
               "IP-ASN",
               "399358"
+            ],
+            [
+              "IP-CIDR",
+              "153.61.208.0/20"
+            ],
+            [
+              "IP-CIDR",
+              "153.61.224.0/22"
             ],
             [
               "IP-CIDR",
@@ -9416,17 +9444,17 @@
         },
         "claude": {
           "data_path": "data/services/claude",
-          "data_sha256": "60acfceb2f6207cd39833f87f62c7e2f49e2993058c3b4988b1adc0ffcd75ca0",
-          "data_entries": 27,
-          "rules": 27,
+          "data_sha256": "f3b0b8e304a55fa072c9f6fe027a5f8da9fb426e6b10dae9c189494481ac97ce",
+          "data_entries": 29,
+          "rules": 29,
           "mihomo": {
             "path": "rule/Mihomo/services/claude.yaml",
-            "sha256": "1335a8e7a710339f4c7999c3046a45b3bd68880aa8b89466324d780439b8d1f1"
+            "sha256": "e7ea0d840d06fb2f8b6a5c7b1adf4f0faeceead2bffacab4e0174c76ab2f043b"
           },
           "shadowrocket": {
             "status": "available",
             "path": "rule/Shadowrocket/services/claude.list",
-            "sha256": "0440e890615bf34ffc9de6bb46e6ef5d98846afbc4efdafcc50ac4bb63b78fbb"
+            "sha256": "daff6c4c81c7115d04d5a767eaffed5c9e3e4bd8511bec57a561039ae6a9f7a3"
           },
           "project": "service-claude"
         },
@@ -28587,11 +28615,11 @@
         "ai": {
           "data_path": "data/groups/ai",
           "data_sha256": "b6da69fbae29e7516e233f97354d2d59261c95f64801489541d400f31ef5ca52",
-          "data_entries": 257,
-          "rules": 257,
+          "data_entries": 259,
+          "rules": 259,
           "mihomo": {
             "path": "rule/Mihomo/groups/ai.yaml",
-            "sha256": "7ab665c153e1959afbddb190a61fcd734424e7b923214267f878ae28e047ee6d"
+            "sha256": "1d80cce0a4bbbc0e063bfaa461c28d0dd484823d2fea6af4f6aacea4c6c0e4d9"
           },
           "shadowrocket": {
             "status": "unavailable",
@@ -31205,7 +31233,7 @@
     },
     "index": {
       "path": "data/README.md",
-      "sha256": "094299b9979369e3e20cf899fa727cdf6f7e04181514593724e55b953f1b83f4"
+      "sha256": "10a2aa2f26ae3fd641788a047ed38467db1b2aa4db0d39d36fbb49d3f0a28281"
     }
   }
 }
