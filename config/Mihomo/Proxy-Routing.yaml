@@ -875,6 +875,14 @@
     "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/itiger.yaml"
     "interval": 86400
     "proxy": "DIRECT"
+  "service-stripe":
+    "type": "http"
+    "behavior": "classical"
+    "format": "yaml"
+    "path": "./rules/service-stripe.yaml"
+    "url": "https://raw.githubusercontent.com/leon4z/proxy-routing/main/rule/Mihomo/services/stripe.yaml"
+    "interval": 86400
+    "proxy": "DIRECT"
   "category-telemetry":
     "type": "http"
     "behavior": "classical"

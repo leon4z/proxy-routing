@@ -10,3 +10,4 @@ include:services/hsbc-hk
 include:services/firstrade
 include:services/schwab
 include:services/ibkr
+include:services/stripe
