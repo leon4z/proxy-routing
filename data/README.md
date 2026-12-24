@@ -1,6 +1,6 @@
 # 规则库索引
 
-固定上游版本 `20261221094014`。
+固定上游版本 `20261223125516`。
 
 服务归入 services，聚合组与通用匹配集合归入 groups。聚合文件的 include 路径以 data/ 为起点。来源与本地补充记录在 manifest.json。
 
@@ -1543,7 +1543,7 @@
 | [groups/category-porn](groups/category-porn) | 6665 | [YAML](../rule/Mihomo/groups/category-porn.yaml) | 域名正则待适配 |
 | [groups/category-proxy-tunnels](groups/category-proxy-tunnels) | 16 | [YAML](../rule/Mihomo/groups/category-proxy-tunnels.yaml) | [LIST](../rule/Shadowrocket/groups/category-proxy-tunnels.list) |
 | [groups/category-pt](groups/category-pt) | 127 | [YAML](../rule/Mihomo/groups/category-pt.yaml) | [LIST](../rule/Shadowrocket/groups/category-pt.list) |
-| [groups/category-public-tracker](groups/category-public-tracker) | 262 | [YAML](../rule/Mihomo/groups/category-public-tracker.yaml) | [LIST](../rule/Shadowrocket/groups/category-public-tracker.list) |
+| [groups/category-public-tracker](groups/category-public-tracker) | 269 | [YAML](../rule/Mihomo/groups/category-public-tracker.yaml) | [LIST](../rule/Shadowrocket/groups/category-public-tracker.list) |
 | [groups/category-remote-control](groups/category-remote-control) | 8 | [YAML](../rule/Mihomo/groups/category-remote-control.yaml) | [LIST](../rule/Shadowrocket/groups/category-remote-control.list) |
 | [groups/category-retail-ru](groups/category-retail-ru) | 82 | [YAML](../rule/Mihomo/groups/category-retail-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-retail-ru.list) |
 | [groups/category-ru](groups/category-ru) | 2474 | [YAML](../rule/Mihomo/groups/category-ru.yaml) | [LIST](../rule/Shadowrocket/groups/category-ru.list) |
